@@ -14,7 +14,8 @@
  table{border-collapse:collapse;width:100%;font-size:13px}
  th,td{padding:6px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
  th{position:sticky;top:0;background:#f3f3f3} th[data-tri]{cursor:pointer}
- tbody tr{cursor:pointer} tbody tr:hover{background:#f8f8f8}
+ tbody tr{cursor:pointer} tbody tr:hover{filter:brightness(.95)}
+ tr.ouvert{background:#c8e6c9} tr.date{background:#ffcc80}
  .num span{display:inline-block;transform:translate(-50%,-50%);white-space:nowrap;background:#c0392b;color:#fff;
    font-weight:bold;font-size:12px;padding:3px 7px;border-radius:14px;border:2px solid #fff;box-shadow:0 1px 4px #0008}
  @media (max-width:800px){#main{flex-direction:column}#liste{width:auto;height:45%;border-left:0;border-top:1px solid #ccc}}
@@ -43,7 +44,7 @@ const metro = m => m.pays !== 'FRA' || (m.coord
   ? m.coord[0] > 41 && m.coord[0] < 51.5 && m.coord[1] > -5.5 && m.coord[1] < 9.8
   : !/guadeloupe|martinique|guyane|réunion|mayotte|calédonie|polynésie|tahiti/i.test(m.lieu));
 const insc = m => m.inscription ? 'le ' + fr(m.inscription)
-  : m.remplissage ? 'Ouverte (' + esc(m.remplissage) + ')' : '—';
+  : m.remplissage ? 'Ouvert (' + esc(m.remplissage) + ')' : 'Attente de date';
 const infos = m => '<b>' + m.num + '. ' + esc(m.nom) + '</b><br>' + esc(m.lieu) + ' (' + m.pays + ')<br>' +
   fr(m.debut) + (m.fin !== m.debut ? ' au ' + fr(m.fin) : '') + '<br>' + esc(m.discipline) +
   ' · niveau ' + esc(m.niveau) + ' · ' + esc(m.statut) + '<br>Inscription : ' + insc(m);
@@ -66,15 +67,13 @@ function draw(recadrer) {
     marques.set(k, L.marker(ms[0].coord, {icon: L.divIcon({className: 'num', iconSize: [0, 0], html: '<span>' + txt + '</span>'})})
       .addTo(layer).bindPopup(ms.map(infos).join('<hr>'), {maxHeight: 250}));
   });
-  // Sans date d'inscription à venir : toujours en fin de tableau
-  const rows = [...list].sort((a, b) => {
-    const x = a[tri], y = b[tri];
-    if (!x || !y) return (!x) - (!y) || a.num - b.num;
-    return sens * x.localeCompare(y) || a.num - b.num;
-  });
+  // Tri par inscription : ouvertes, puis dates à venir, puis en attente
+  const cle = m => tri === 'debut' ? m.debut : m.inscription || (m.remplissage ? '0' : '9');
+  const rows = [...list].sort((a, b) => sens * cle(a).localeCompare(cle(b)) || a.num - b.num);
   $('corps').innerHTML = '';
   rows.forEach(m => {
     const tr = document.createElement('tr');
+    tr.className = m.inscription ? 'date' : m.remplissage ? 'ouvert' : '';
     tr.innerHTML = '<td><b>' + m.num + '</b></td><td>' + fr(m.debut) + '</td><td><b>' + esc(m.nom) + '</b><br>' +
       esc(m.lieu) + ' (' + m.pays + ') · ' + esc(m.discipline) + ' · niv. ' + esc(m.niveau) + '</td><td>' + insc(m) + '</td>';
     tr.onclick = () => {
