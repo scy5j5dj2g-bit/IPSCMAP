@@ -1,0 +1,262 @@
+[
+ {
+  "discipline": "HG, PCC",
+  "niveau": "3",
+  "nom": "EG-CZ Cup 2026",
+  "lieu": "Quimper",
+  "debut": "2026-12-03",
+  "fin": "2026-12-06",
+  "statut": "",
+  "coord": [
+   47.9960325,
+   -4.1024782
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "nom": "TSV Départemental Martinique 2026",
+  "lieu": "Martinique",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "statut": "",
+  "coord": [
+   14.6113732,
+   -60.9620777
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "nom": "Atlas JMD Cup 2027",
+  "lieu": "L'Isle-sur-la-Sorgue",
+  "debut": "2027-02-12",
+  "fin": "2027-02-14",
+  "statut": "définitif",
+  "coord": [
+   43.9185354,
+   5.0515385
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "nom": "Black Beard Trophy 2027",
+  "lieu": "Guadeloupe",
+  "debut": "2027-03-17",
+  "fin": "2027-03-21",
+  "statut": "",
+  "coord": [
+   16.2528827,
+   -61.5686855
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "3",
+  "nom": "Black Beard Trophy PCC 2027",
+  "lieu": "Guadeloupe",
+  "debut": "2027-03-17",
+  "fin": "2027-03-21",
+  "statut": "",
+  "coord": [
+   16.2528827,
+   -61.5686855
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "2",
+  "nom": "Arras SpringCup 2027",
+  "lieu": "Arras",
+  "debut": "2027-03-20",
+  "fin": "2027-03-21",
+  "statut": "définitif",
+  "coord": [
+   50.291048,
+   2.7772211
+  ]
+ },
+ {
+  "discipline": "SG",
+  "niveau": "3",
+  "nom": "Selongey Baret Shotgun Cup 2027",
+  "lieu": "Selongey",
+  "debut": "2027-03-27",
+  "fin": "2027-03-28",
+  "statut": "définitif",
+  "coord": [
+   47.5873754,
+   5.1868262
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "3",
+  "nom": "Phoenix Trophy 2027",
+  "lieu": "Vertus",
+  "debut": "2027-04-09",
+  "fin": "2027-04-11",
+  "statut": "",
+  "coord": [
+   48.9021524,
+   3.9985238
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "nom": "Occitan Cup Meauzac 2027",
+  "lieu": "Meauzac",
+  "debut": "2027-04-17",
+  "fin": "2027-04-18",
+  "statut": "définitif",
+  "coord": [
+   44.0890352,
+   1.2400417
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "3",
+  "nom": "TSCA Deep Water Cup HG & PCC 2027",
+  "lieu": "Saint Jean de Marsacq",
+  "debut": "2027-05-07",
+  "fin": "2027-05-09",
+  "statut": "définitif",
+  "coord": [
+   43.6249983,
+   -1.2573335
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "2",
+  "nom": "Racan HG & PCC Trophy 2027",
+  "lieu": "Saint Paterne Racan",
+  "debut": "2027-05-15",
+  "fin": "2027-05-17",
+  "statut": "définitif",
+  "coord": [
+   47.6023014,
+   0.4840548
+  ]
+ },
+ {
+  "discipline": "SG",
+  "niveau": "3",
+  "nom": "Phoenix Shotgun Trophy 2027",
+  "lieu": "Vertus",
+  "debut": "2027-05-29",
+  "fin": "2027-05-30",
+  "statut": "",
+  "coord": [
+   48.9021524,
+   3.9985238
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "nom": "Match des Gônes 2027",
+  "lieu": "Saint Priest",
+  "debut": "2027-06-11",
+  "fin": "2027-06-13",
+  "statut": "définitif",
+  "coord": [
+   44.7177,
+   4.54685
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "nom": "Uzes Cup 2027",
+  "lieu": "Saint-Siffret",
+  "debut": "2027-06-25",
+  "fin": "2027-06-27",
+  "statut": "définitif",
+  "coord": [
+   44.0160913,
+   4.4663701
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "2",
+  "nom": "The Fox's Five",
+  "lieu": "Tinqueux",
+  "debut": "2027-07-10",
+  "fin": "2027-07-11",
+  "statut": "définitif",
+  "coord": [
+   49.2479272,
+   3.9861411
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "3",
+  "nom": "CDF PCC 2027",
+  "lieu": "Châteauroux",
+  "debut": "2027-07-26",
+  "fin": "2027-07-27",
+  "statut": "",
+  "coord": [
+   46.8203785,
+   1.6770956
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "nom": "CDF Iron Sight 2027",
+  "lieu": "Châteauroux",
+  "debut": "2027-07-28",
+  "fin": "2027-07-29",
+  "statut": "",
+  "coord": [
+   46.8203785,
+   1.6770956
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "nom": "CDF Optic Sight 2027",
+  "lieu": "Châteauroux",
+  "debut": "2027-07-30",
+  "fin": "2027-07-31",
+  "statut": "",
+  "coord": [
+   46.8203785,
+   1.6770956
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "nom": "TVR Cup 2027",
+  "lieu": "Lain",
+  "debut": "2027-09-17",
+  "fin": "2027-09-19",
+  "statut": "définitif",
+  "coord": [
+   47.61768,
+   3.34346
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "2",
+  "nom": "CVL Cup 2027",
+  "lieu": "Saint-Georges-sur-Cher",
+  "debut": "2027-09-24",
+  "fin": "2027-09-25",
+  "statut": "définitif",
+  "coord": [
+   47.3258694,
+   1.1304784
+  ]
+ }
+]
