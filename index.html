@@ -4,18 +4,25 @@
 <title>Compétitions IPSC France</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
- body{margin:0;font-family:sans-serif} #bar{padding:8px;display:flex;gap:8px;flex-wrap:wrap}
- #map{height:calc(100vh - 48px)}
+ body{margin:0;font-family:sans-serif;display:flex;flex-direction:column;height:100vh;height:100dvh}
+ #bar{padding:8px;display:flex;gap:8px;flex-wrap:wrap}
+ #main{flex:1;display:flex;min-height:0}
+ #map{flex:1}
+ #liste{width:320px;overflow-y:auto;border-left:1px solid #ccc}
+ .item{padding:8px 10px;border-bottom:1px solid #eee;cursor:pointer;font-size:14px}
+ .item:hover{background:#f3f3f3}
+ .item b{color:#c0392b}
  .num span{display:inline-block;transform:translate(-50%,-50%);white-space:nowrap;
    background:#c0392b;color:#fff;font-weight:bold;font-size:13px;min-width:14px;text-align:center;
    padding:4px 6px;border-radius:14px;border:2px solid #fff;box-shadow:0 1px 4px #0008}
+ @media (max-width:700px){#main{flex-direction:column}#liste{width:auto;height:40%;border-left:0;border-top:1px solid #ccc}}
 </style></head><body>
 <div id="bar">
  <select id="disc"><option value="">Toutes disciplines</option><option>HG</option><option>PCC</option><option>SG</option><option>RF</option></select>
  <select id="niv"><option value="">Tous niveaux</option><option>2</option><option>3</option><option>4</option></select>
  <label><input type="checkbox" id="futur" checked> À venir seulement</label>
 </div>
-<div id="map"></div>
+<div id="main"><div id="map"></div><div id="liste"></div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 const map = L.map('map').setView([46.6, 2.5], 6);
@@ -23,27 +30,42 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: '© 
 const layer = L.layerGroup().addTo(map);
 let data = [];
 const fr = d => d.split('-').reverse().join('/');
+const infos = m => '<b>' + m.num + '. ' + m.nom + '</b><br>' + m.lieu + '<br>' + fr(m.debut) +
+  (m.fin !== m.debut ? ' au ' + fr(m.fin) : '') +
+  '<br>' + m.discipline + ' · niveau ' + m.niveau + ' · ' + m.statut;
 function draw() {
   layer.clearLayers();
+  liste.innerHTML = '';
   const d = disc.value, n = niv.value, today = new Date().toISOString().slice(0, 10);
-  const list = data.filter(m => m.coord
-    && (!d || m.discipline.includes(d))
+  const list = data.filter(m => (!d || m.discipline.includes(d))
     && (!n || m.niveau === n)
     && (!futur.checked || m.fin >= today)
     && m.statut !== 'annulé')
-    .sort((a, b) => a.debut.localeCompare(b.debut));
+    .sort((a, b) => a.debut.localeCompare(b.debut))
+    .map((m, i) => ({...m, num: i + 1}));
   const lieux = new Map();
-  list.forEach((m, i) => {
+  list.filter(m => m.coord).forEach(m => {
     const k = m.coord.join(',');
     if (!lieux.has(k)) lieux.set(k, []);
-    lieux.get(k).push({...m, num: i + 1});
+    lieux.get(k).push(m);
   });
-  lieux.forEach(ms => {
+  const marqueurs = new Map();
+  lieux.forEach((ms, k) => {
     const icon = L.divIcon({className: 'num', iconSize: [0, 0],
       html: '<span>' + ms.map(m => m.num).join(', ') + '</span>'});
-    L.marker(ms[0].coord, {icon}).addTo(layer).bindPopup(ms.map(m =>
-      '<b>' + m.num + '. ' + m.nom + '</b><br>' + m.lieu + '<br>' + fr(m.debut) + ' au ' + fr(m.fin) +
-      '<br>' + m.discipline + ' · niveau ' + m.niveau + ' · ' + m.statut).join('<hr>'), {maxHeight: 250});
+    marqueurs.set(k, L.marker(ms[0].coord, {icon}).addTo(layer)
+      .bindPopup(ms.map(infos).join('<hr>'), {maxHeight: 250}));
+  });
+  list.forEach(m => {
+    const div = document.createElement('div');
+    div.className = 'item';
+    div.innerHTML = infos(m) + (m.coord ? '' : '<br><i>Lieu non localisé</i>');
+    div.onclick = () => {
+      if (!m.coord) return;
+      map.setView(m.coord, 9);
+      marqueurs.get(m.coord.join(',')).openPopup();
+    };
+    liste.appendChild(div);
   });
 }
 fetch('matches.json', {cache: 'no-store'}).then(r => r.json()).then(j => { data = j; draw(); });
