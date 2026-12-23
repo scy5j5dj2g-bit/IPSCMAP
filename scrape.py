@@ -16,6 +16,15 @@ def parse_dates(t):
     d1, m1, d2, m2, y = m.groups()
     return f'{y}-{m1 or m2}-{d1}', f'{y}-{m2 or m1}-{d2 or d1}'
 
+def parse_heure(t):
+    m = re.search(r'(\d{1,2}):(\d{2})\s*([AP]M)?', t)
+    if not m:
+        return ''
+    h = int(m[1])
+    if m[3]:
+        h = h % 12 + (12 if m[3] == 'PM' else 0)
+    return f'{h:02d}:{m[2]}'
+
 def parse_insc(t):
     m = re.match(r'(\d{1,2}) (\w{3}) (\d{4})', t)
     if m and m[2] in MOIS:
@@ -52,7 +61,7 @@ for url, tr in lignes:
     util = txt[7] if len(txt) > 7 else ''
     m = {'lien': lien, 'discipline': txt[0], 'niveau': txt[1], 'pays': flag[1], 'nom': txt[3],
          'lieu': txt[4], 'debut': debut, 'fin': fin, 'statut': txt[6],
-         'inscription': parse_insc(util),
+         'inscription': parse_insc(util), 'heure': parse_heure(util),
          'remplissage': util if util.endswith('%') else '', 'coord': coord}
     k = (m['pays'], m['nom'], debut, m['discipline'])
     if k not in vus:

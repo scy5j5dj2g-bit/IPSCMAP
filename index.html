@@ -43,7 +43,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const metro = m => m.pays !== 'FRA' || (m.coord
   ? m.coord[0] > 41 && m.coord[0] < 51.5 && m.coord[1] > -5.5 && m.coord[1] < 9.8
   : !/guadeloupe|martinique|guyane|réunion|mayotte|calédonie|polynésie|tahiti/i.test(m.lieu));
-const insc = m => m.inscription ? 'le ' + fr(m.inscription)
+const insc = m => m.inscription ? 'le ' + fr(m.inscription) + (m.heure ? ' à ' + esc(m.heure) : '')
   : m.remplissage ? 'Ouvert (' + esc(m.remplissage) + ')' : 'Attente de date';
 const lien = m => /^https?:/.test(m.lien) ? ' <a href="' + esc(m.lien) + '" target="_blank" rel="noopener" title="Page du match">🔗</a>' : '';
 const infos = m => '<b>' + m.num + '. ' + esc(m.nom) + '</b>' + lien(m) + '<br>' + esc(m.lieu) + ' (' + m.pays + ')<br>' +
@@ -69,7 +69,7 @@ function draw(recadrer) {
       .addTo(layer).bindPopup(ms.map(infos).join('<hr>'), {maxHeight: 250}));
   });
   // Tri par inscription : ouvertes, puis dates à venir, puis en attente
-  const cle = m => tri === 'debut' ? m.debut : m.inscription || (m.remplissage ? '0' : '9');
+  const cle = m => tri === 'debut' ? m.debut : (m.inscription ? m.inscription + (m.heure || '') : m.remplissage ? '0' : '9');
   const rows = [...list].sort((a, b) => sens * cle(a).localeCompare(cle(b)) || a.num - b.num);
   $('corps').innerHTML = '';
   rows.forEach(m => {
