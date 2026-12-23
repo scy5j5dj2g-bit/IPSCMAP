@@ -3,7 +3,8 @@ from urllib.parse import unquote
 import requests
 from bs4 import BeautifulSoup
 
-URL = 'https://ipscmatch.de/index.pl?lang=en'
+# FFTir d'abord (liste française complète), puis le calendrier international
+URLS = ['https://ipsc.fftir.org/index.pl?lang=en', 'https://ipscmatch.de/index.pl?lang=en']
 NTFY = os.environ.get('NTFY_TOPIC')
 UA = {'User-Agent': 'ipsc-map/2.0 (usage perso)'}
 MOIS = dict(zip('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(), range(1, 13)))
@@ -21,10 +22,14 @@ def parse_insc(t):
         return f'{m[3]}-{MOIS[m[2]]:02d}-{int(m[1]):02d}'
     return None
 
-r = requests.get(URL, headers=UA, timeout=60)
-r.raise_for_status()
+lignes = []
+for url in URLS:
+    r = requests.get(url, headers=UA, timeout=60)
+    r.raise_for_status()
+    lignes += BeautifulSoup(r.text, 'html.parser').find_all('tr')
+
 matches, vus = [], set()
-for tr in BeautifulSoup(r.text, 'html.parser').find_all('tr'):
+for tr in lignes:
     td = tr.find_all('td', recursive=False)
     if len(td) < 7:
         continue
