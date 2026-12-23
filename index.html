@@ -37,7 +37,8 @@ function draw() {
   layer.clearLayers();
   liste.innerHTML = '';
   const d = disc.value, n = niv.value, today = new Date().toISOString().slice(0, 10);
-  const list = data.filter(m => (!d || m.discipline.includes(d))
+  const metro = m => !m.coord || (m.coord[0] > 41 && m.coord[0] < 51.5 && m.coord[1] > -5.5 && m.coord[1] < 9.8);
+  const list = data.filter(m => metro(m) && (!d || m.discipline.includes(d))
     && (!n || m.niveau === n)
     && (!futur.checked || m.fin >= today)
     && m.statut !== 'annulé')
