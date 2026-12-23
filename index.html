@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compétitions IPSC France</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+ body{margin:0;font-family:sans-serif} #bar{padding:8px;display:flex;gap:8px;flex-wrap:wrap}
+ #map{height:calc(100vh - 48px)}
+</style></head><body>
+<div id="bar">
+ <select id="disc"><option value="">Toutes disciplines</option><option>HG</option><option>PCC</option><option>SG</option><option>RF</option></select>
+ <select id="niv"><option value="">Tous niveaux</option><option>2</option><option>3</option><option>4</option></select>
+ <label><input type="checkbox" id="futur" checked> À venir seulement</label>
+</div>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const map = L.map('map').setView([46.6, 2.5], 6);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: '© OpenStreetMap'}).addTo(map);
+const layer = L.layerGroup().addTo(map);
+let data = [];
+function draw() {
+  layer.clearLayers();
+  const d = disc.value, n = niv.value, today = new Date().toISOString().slice(0, 10);
+  data.filter(m => m.coord
+    && (!d || m.discipline.includes(d))
+    && (!n || m.niveau === n)
+    && (!futur.checked || m.fin >= today)
+    && m.statut !== 'annulé').forEach(m => {
+      L.marker(m.coord).addTo(layer).bindPopup(
+        '<b>' + m.nom + '</b><br>' + m.lieu + '<br>' + m.debut + ' au ' + m.fin +
+        '<br>' + m.discipline + ' · niveau ' + m.niveau + ' · ' + m.statut);
+  });
+}
+fetch('matches.json').then(r => r.json()).then(j => { data = j; draw(); });
+[disc, niv, futur].forEach(e => e.onchange = draw);
+</script></body></html>
