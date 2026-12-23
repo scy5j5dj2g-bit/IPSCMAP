@@ -112,6 +112,22 @@
   ]
  },
  {
+  "discipline": "HG, PCC",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "EG-CZ Cup 2026",
+  "lieu": "Quimper",
+  "debut": "2026-12-03",
+  "fin": "2026-12-06",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   47.983988433353794,
+   -4.031642644109646
+  ]
+ },
+ {
   "discipline": "PCC",
   "niveau": "1",
   "pays": "GER",
@@ -258,6 +274,22 @@
  {
   "discipline": "HG",
   "niveau": "2",
+  "pays": "FRA",
+  "nom": "TSV Départemental Martinique 2026",
+  "lieu": "Martinique",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   14.666203834625042,
+   -61.08868846024869
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
   "pays": "GER",
   "nom": "IPSC goes Cinema 12th Edition",
   "lieu": "Rehden",
@@ -285,22 +317,6 @@
   "coord": [
    50.07075715097317,
    8.530744727017131
-  ]
- },
- {
-  "discipline": "HG",
-  "niveau": "2",
-  "pays": "FRA",
-  "nom": "TSV Départemental Martinique 2026",
-  "lieu": "Martinique",
-  "debut": "2026-12-12",
-  "fin": "2026-12-12",
-  "statut": "",
-  "inscription": null,
-  "remplissage": "",
-  "coord": [
-   14.666203834625042,
-   -61.08868846024869
   ]
  },
  {
@@ -768,22 +784,6 @@
   ]
  },
  {
-  "discipline": "PCC",
-  "niveau": "2",
-  "pays": "GER",
-  "nom": "3. Merkendorfer Level II PCC Match",
-  "lieu": "Merkendorf",
-  "debut": "2027-02-12",
-  "fin": "2027-02-14",
-  "statut": "final",
-  "inscription": null,
-  "remplissage": "109%",
-  "coord": [
-   49.19637769496055,
-   10.70044578759954
-  ]
- },
- {
   "discipline": "HG",
   "niveau": "2",
   "pays": "FRA",
@@ -797,6 +797,22 @@
   "coord": [
    43.89833490198607,
    5.0627552322539975
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "3. Merkendorfer Level II PCC Match",
+  "lieu": "Merkendorf",
+  "debut": "2027-02-12",
+  "fin": "2027-02-14",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "109%",
+  "coord": [
+   49.19637769496055,
+   10.70044578759954
   ]
  },
  {
@@ -1058,6 +1074,32 @@
  {
   "discipline": "HG",
   "niveau": "3",
+  "pays": "FRA",
+  "nom": "Black Beard Trophy 2027",
+  "lieu": "Guadeloupe",
+  "debut": "2027-03-17",
+  "fin": "2027-03-21",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": null
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "Black Beard Trophy PCC 2027",
+  "lieu": "Guadeloupe",
+  "debut": "2027-03-17",
+  "fin": "2027-03-21",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": null
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
   "pays": "GER",
   "nom": "12th PSC Challenge 2027",
   "lieu": "Karlstadt",
@@ -1264,6 +1306,22 @@
   ]
  },
  {
+  "discipline": "HG, PCC",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "Phoenix Trophy 2027",
+  "lieu": "Vertus",
+  "debut": "2027-04-09",
+  "fin": "2027-04-11",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   48.9145515706531,
+   3.98885174318766
+  ]
+ },
+ {
   "discipline": "HG",
   "niveau": "3",
   "pays": "POL",
@@ -1373,6 +1431,22 @@
   "coord": [
    51.35011885814515,
    12.334602284153723
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "Occitan Cup Meauzac 2027",
+  "lieu": "Meauzac",
+  "debut": "2027-04-17",
+  "fin": "2027-04-18",
+  "statut": "final",
+  "inscription": "2027-01-25",
+  "remplissage": "",
+  "coord": [
+   44.08183312879239,
+   1.2251398026323488
   ]
  },
  {
@@ -1696,6 +1770,22 @@
   ]
  },
  {
+  "discipline": "SG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "Phoenix Shotgun Trophy 2027",
+  "lieu": "Vertus",
+  "debut": "2027-05-29",
+  "fin": "2027-05-30",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   48.9145515706531,
+   3.98885174318766
+  ]
+ },
+ {
   "discipline": "HG",
   "niveau": "3",
   "pays": "GER",
@@ -1889,6 +1979,22 @@
  },
  {
   "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "Uzes Cup 2027",
+  "lieu": "Saint-Siffret",
+  "debut": "2027-06-25",
+  "fin": "2027-06-27",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "93%",
+  "coord": [
+   44.00759422102515,
+   4.484749763678725
+  ]
+ },
+ {
+  "discipline": "HG",
   "niveau": "2",
   "pays": "GER",
   "nom": "Bodensee Waterworld",
@@ -1917,22 +2023,6 @@
   "coord": [
    47.673318557982796,
    9.449572940470347
-  ]
- },
- {
-  "discipline": "HG",
-  "niveau": "3",
-  "pays": "FRA",
-  "nom": "Uzes Cup 2027",
-  "lieu": "Saint-Siffret",
-  "debut": "2027-06-25",
-  "fin": "2027-06-27",
-  "statut": "final",
-  "inscription": null,
-  "remplissage": "93%",
-  "coord": [
-   44.00759422102515,
-   4.484749763678725
   ]
  },
  {
@@ -2032,6 +2122,22 @@
   ]
  },
  {
+  "discipline": "HG, PCC",
+  "niveau": "2",
+  "pays": "FRA",
+  "nom": "The Fox's Five",
+  "lieu": "Tinqueux",
+  "debut": "2027-07-10",
+  "fin": "2027-07-11",
+  "statut": "final",
+  "inscription": "2027-02-07",
+  "remplissage": "",
+  "coord": [
+   49.24906865235779,
+   3.998363252779092
+  ]
+ },
+ {
   "discipline": "HG-KK",
   "niveau": "2",
   "pays": "GER",
@@ -2077,6 +2183,54 @@
   "coord": [
    49.95549043478704,
    9.783251740550964
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "CDF PCC 2027",
+  "lieu": "Châteauroux",
+  "debut": "2027-07-26",
+  "fin": "2027-07-27",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   46.815421180930336,
+   1.7558746200255273
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "CDF Iron Sight 2027",
+  "lieu": "Châteauroux",
+  "debut": "2027-07-28",
+  "fin": "2027-07-29",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   46.815421180930336,
+   1.7558746200255273
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "CDF Optic Sight 2027",
+  "lieu": "Châteauroux",
+  "debut": "2027-07-30",
+  "fin": "2027-07-31",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   46.815421180930336,
+   1.7558746200255273
   ]
  },
  {
@@ -2272,6 +2426,22 @@
   ]
  },
  {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "TVR Cup 2027",
+  "lieu": "Lain",
+  "debut": "2027-09-17",
+  "fin": "2027-09-19",
+  "statut": "final",
+  "inscription": "2027-03-07",
+  "remplissage": "",
+  "coord": [
+   47.59073285156027,
+   3.3466995225725937
+  ]
+ },
+ {
   "discipline": "SG",
   "niveau": "1",
   "pays": "GER",
@@ -2301,22 +2471,6 @@
   "coord": [
    49.95549043478704,
    9.783251740550964
-  ]
- },
- {
-  "discipline": "HG",
-  "niveau": "3",
-  "pays": "FRA",
-  "nom": "TVR Cup 2027",
-  "lieu": "Lain",
-  "debut": "2027-09-17",
-  "fin": "2027-09-19",
-  "statut": "final",
-  "inscription": "2027-03-07",
-  "remplissage": "",
-  "coord": [
-   47.59073285156027,
-   3.3466995225725937
   ]
  },
  {
