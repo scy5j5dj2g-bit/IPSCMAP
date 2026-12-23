@@ -1,67 +1,72 @@
-import json, hashlib, time, os, re
+import json, os, re, datetime
+from urllib.parse import unquote
 import requests
 from bs4 import BeautifulSoup
 
-URL = 'https://ipsc.fftir.org/index.pl?lang=fr&sort=level'
-NTFY = os.environ.get('NTFY_TOPIC', 'ipsc-france-valery')
-UA = {'User-Agent': 'ipsc-map/1.0 (usage perso)'}
+URL = 'https://ipscmatch.de/index.pl?lang=en'
+NTFY = os.environ.get('NTFY_TOPIC')
+UA = {'User-Agent': 'ipsc-map/2.0 (usage perso)'}
+MOIS = dict(zip('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(), range(1, 13)))
 
-def load(path, default):
-    try:
-        return json.load(open(path, encoding='utf-8'))
-    except FileNotFoundError:
-        return default
-
-geocache = load('geocache.json', {})
-
-def geocode(place):
-    if place in geocache:
-        return geocache[place]
-    r = requests.get('https://nominatim.openstreetmap.org/search',
-        params={'q': place + ', France', 'format': 'json', 'limit': 1}, headers=UA, timeout=30)
-    data = r.json()
-    geocache[place] = [float(data[0]['lat']), float(data[0]['lon'])] if data else None
-    time.sleep(1.1)
-    return geocache[place]
-
-def parse_dates(text):
-    m = re.match(r'(\d{2})\.(?:(\d{2})\.)?(?:\s*[–-]\s*(\d{2})\.(\d{2})\.)?(\d{4})', text.strip())
+def parse_dates(t):
+    m = re.match(r'(\d{2})\.(?:(\d{2})\.)?(?:\s*[–-]\s*(\d{2})\.(\d{2})\.)?(\d{4})', t)
     if not m:
         return None, None
     d1, m1, d2, m2, y = m.groups()
-    start = f'{y}-{m1 or m2}-{d1}'
-    end = f'{y}-{m2 or m1}-{d2 or d1}'
-    return start, end
+    return f'{y}-{m1 or m2}-{d1}', f'{y}-{m2 or m1}-{d2 or d1}'
 
-html = requests.get(URL, headers=UA, timeout=30).text
-soup = BeautifulSoup(html, 'html.parser')
-matches = []
-for tr in soup.select('table tr'):
-    td = [c.get_text(' ', strip=True) for c in tr.find_all('td')]
+def parse_insc(t):
+    m = re.match(r'(\d{1,2}) (\w{3}) (\d{4})', t)
+    if m and m[2] in MOIS:
+        return f'{m[3]}-{MOIS[m[2]]:02d}-{int(m[1]):02d}'
+    return None
+
+r = requests.get(URL, headers=UA, timeout=60)
+r.raise_for_status()
+matches, vus = [], set()
+for tr in BeautifulSoup(r.text, 'html.parser').find_all('tr'):
+    td = tr.find_all('td', recursive=False)
     if len(td) < 7:
         continue
-    discipline, level, region, name, place, dates, status = td[:7]
-    start, end = parse_dates(dates)
-    if not start:
+    txt = [c.get_text(' ', strip=True) for c in td]
+    img = td[2].find('img')
+    flag = re.search(r'flag-([A-Z]{3})', img.get('src', '')) if img else None
+    debut, fin = parse_dates(txt[5])
+    if not flag or not debut:
         continue
-    matches.append({'discipline': discipline, 'niveau': level, 'nom': name,
-        'lieu': place, 'debut': start, 'fin': end, 'statut': status,
-        'coord': geocode(place)})
+    coord = None
+    for a in tr.find_all('a', href=True):
+        c = re.search(r'maps/place/\s*(-?\d+(?:\.\d+)?)\s*,[\s+]*(-?\d+(?:\.\d+)?)', unquote(a['href']))
+        if c:
+            coord = [float(c[1]), float(c[2])]
+    util = txt[7] if len(txt) > 7 else ''
+    m = {'discipline': txt[0], 'niveau': txt[1], 'pays': flag[1], 'nom': txt[3],
+         'lieu': txt[4], 'debut': debut, 'fin': fin, 'statut': txt[6],
+         'inscription': parse_insc(util),
+         'remplissage': util if util.endswith('%') else '', 'coord': coord}
+    k = (m['pays'], m['nom'], debut, m['discipline'])
+    if k not in vus:
+        vus.add(k)
+        matches.append(m)
 
+if not matches:
+    raise SystemExit('Aucun match lu : la page a change, matches.json est conserve.')
 matches.sort(key=lambda m: m['debut'])
 
-old = load('matches.json', [])
-key = lambda m: (m['nom'], m['debut'], m['fin'], m['lieu'], m['statut'], m['discipline'])
-old_map = {key(m) for m in old}
-new_map = {key(m) for m in matches}
-added = [m for m in matches if key(m) not in old_map]
-removed = [m for m in old if key(m) not in new_map]
-
+try:
+    old = json.load(open('matches.json', encoding='utf-8'))
+except FileNotFoundError:
+    old = []
 json.dump(matches, open('matches.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-json.dump(geocache, open('geocache.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(len(matches), 'matchs,', len({m['pays'] for m in matches}), 'pays')
 
-if old and (added or removed):
-    lines = ['Nouveau/modifié : ' + m['nom'] + ' (' + m['lieu'] + ', ' + m['debut'] + ', ' + m['statut'] + ')' for m in added[:8]]
-    lines += ['Retiré/modifié : ' + m['nom'] for m in removed[:4]]
-    requests.post('https://ntfy.sh/' + NTFY, data='\n'.join(lines).encode('utf-8'),
-        headers={'Title': 'Calendrier IPSC mis à jour'})
+# Alertes : matchs français à venir uniquement
+today = datetime.date.today().isoformat()
+key = lambda m: (m['nom'], m['debut'], m['fin'], m['lieu'], m['statut'], m['discipline'], m.get('inscription'))
+if NTFY and old and 'pays' in old[0]:
+    avant = {key(m) for m in old if m['pays'] == 'FRA'}
+    new = [m for m in matches if m['pays'] == 'FRA' and m['fin'] >= today and key(m) not in avant]
+    if new:
+        txt = '\n'.join(f"{m['nom']} ({m['lieu']}, {m['debut']}, {m['statut']})" for m in new[:10])
+        requests.post('https://ntfy.sh/' + NTFY, data=txt.encode('utf-8'),
+                      headers={'Title': 'Calendrier IPSC France mis a jour'}, timeout=30)

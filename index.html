@@ -1,74 +1,110 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Compétitions IPSC France</title>
+<title>Compétitions IPSC</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
  body{margin:0;font-family:sans-serif;display:flex;flex-direction:column;height:100vh;height:100dvh}
- #bar{padding:8px;display:flex;gap:8px;flex-wrap:wrap}
- #main{flex:1;display:flex;min-height:0}
- #map{flex:1}
- #liste{width:320px;overflow-y:auto;border-left:1px solid #ccc}
- .item{padding:8px 10px;border-bottom:1px solid #eee;cursor:pointer;font-size:14px}
- .item:hover{background:#f3f3f3}
- .item b{color:#c0392b}
- .num span{display:inline-block;transform:translate(-50%,-50%);white-space:nowrap;
-   background:#c0392b;color:#fff;font-weight:bold;font-size:13px;min-width:14px;text-align:center;
-   padding:4px 6px;border-radius:14px;border:2px solid #fff;box-shadow:0 1px 4px #0008}
- @media (max-width:700px){#main{flex-direction:column}#liste{width:auto;height:40%;border-left:0;border-top:1px solid #ccc}}
+ #bar{padding:8px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+ details{position:relative} summary{cursor:pointer;border:1px solid #999;border-radius:4px;padding:2px 8px}
+ #pays{position:absolute;z-index:2000;background:#fff;border:1px solid #999;padding:6px;max-height:50vh;overflow:auto;white-space:nowrap}
+ #pays label{display:block;padding:2px}
+ #main{flex:1;display:flex;min-height:0} #map{flex:1}
+ #liste{width:520px;overflow:auto;border-left:1px solid #ccc}
+ table{border-collapse:collapse;width:100%;font-size:13px}
+ th,td{padding:6px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
+ th{position:sticky;top:0;background:#f3f3f3} th[data-tri]{cursor:pointer}
+ tbody tr{cursor:pointer} tbody tr:hover{background:#f8f8f8}
+ .num span{display:inline-block;transform:translate(-50%,-50%);white-space:nowrap;background:#c0392b;color:#fff;
+   font-weight:bold;font-size:12px;padding:3px 7px;border-radius:14px;border:2px solid #fff;box-shadow:0 1px 4px #0008}
+ @media (max-width:800px){#main{flex-direction:column}#liste{width:auto;height:45%;border-left:0;border-top:1px solid #ccc}}
 </style></head><body>
 <div id="bar">
- <select id="disc"><option value="">Toutes disciplines</option><option>HG</option><option>PCC</option><option>SG</option><option>RF</option></select>
- <select id="niv"><option value="">Tous niveaux</option><option>2</option><option>3</option><option>4</option></select>
+ <details><summary id="resume">Pays</summary><div id="pays"></div></details>
+ <select id="disc"><option value="">Toutes disciplines</option><option>HG</option><option>PCC</option><option>SG</option><option>RF</option><option>MR</option></select>
+ <select id="niv"><option value="">Tous niveaux</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
  <label><input type="checkbox" id="futur" checked> À venir seulement</label>
 </div>
-<div id="main"><div id="map"></div><div id="liste"></div></div>
+<div id="main"><div id="map"></div><div id="liste"><table>
+ <thead><tr><th>N°</th><th data-tri="debut">Date du match</th><th>Match</th><th data-tri="inscription">Inscription possible</th></tr></thead>
+ <tbody id="corps"></tbody></table></div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
+const $ = id => document.getElementById(id);
 const map = L.map('map').setView([46.6, 2.5], 6);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: '© OpenStreetMap'}).addTo(map);
 const layer = L.layerGroup().addTo(map);
-let data = [];
+let data = [], tri = 'debut', sens = 1;
+const choisis = new Set(['FRA']);
 const fr = d => d.split('-').reverse().join('/');
-const infos = m => '<b>' + m.num + '. ' + m.nom + '</b><br>' + m.lieu + '<br>' + fr(m.debut) +
-  (m.fin !== m.debut ? ' au ' + fr(m.fin) : '') +
-  '<br>' + m.discipline + ' · niveau ' + m.niveau + ' · ' + m.statut;
-function draw() {
-  layer.clearLayers();
-  liste.innerHTML = '';
-  const d = disc.value, n = niv.value, today = new Date().toISOString().slice(0, 10);
-  const metro = m => !m.coord || (m.coord[0] > 41 && m.coord[0] < 51.5 && m.coord[1] > -5.5 && m.coord[1] < 9.8);
-  const list = data.filter(m => metro(m) && (!d || m.discipline.includes(d))
-    && (!n || m.niveau === n)
-    && (!futur.checked || m.fin >= today)
-    && m.statut !== 'annulé')
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// France = métropole et Corse
+const metro = m => m.pays !== 'FRA' || (m.coord
+  ? m.coord[0] > 41 && m.coord[0] < 51.5 && m.coord[1] > -5.5 && m.coord[1] < 9.8
+  : !/guadeloupe|martinique|guyane|réunion|mayotte|calédonie|polynésie|tahiti/i.test(m.lieu));
+const insc = m => m.inscription ? 'le ' + fr(m.inscription)
+  : m.remplissage ? 'Ouverte (' + esc(m.remplissage) + ')' : '—';
+const infos = m => '<b>' + m.num + '. ' + esc(m.nom) + '</b><br>' + esc(m.lieu) + ' (' + m.pays + ')<br>' +
+  fr(m.debut) + (m.fin !== m.debut ? ' au ' + fr(m.fin) : '') + '<br>' + esc(m.discipline) +
+  ' · niveau ' + esc(m.niveau) + ' · ' + esc(m.statut) + '<br>Inscription : ' + insc(m);
+
+function draw(recadrer) {
+  const today = new Date().toISOString().slice(0, 10), d = $('disc').value, n = $('niv').value;
+  const list = data.filter(m => choisis.has(m.pays) && metro(m)
+    && (!d || m.discipline.split(/,\s*/).includes(d)) && (!n || m.niveau === n)
+    && (!$('futur').checked || m.fin >= today) && m.statut !== 'cancelled')
     .sort((a, b) => a.debut.localeCompare(b.debut))
     .map((m, i) => ({...m, num: i + 1}));
-  const lieux = new Map();
+  layer.clearLayers();
+  const lieux = new Map(), marques = new Map();
   list.filter(m => m.coord).forEach(m => {
-    const k = m.coord.join(',');
-    if (!lieux.has(k)) lieux.set(k, []);
-    lieux.get(k).push(m);
+    const k = m.coord.join();
+    lieux.set(k, [...(lieux.get(k) || []), m]);
   });
-  const marqueurs = new Map();
   lieux.forEach((ms, k) => {
-    const icon = L.divIcon({className: 'num', iconSize: [0, 0],
-      html: '<span>' + ms.map(m => m.num).join(', ') + '</span>'});
-    marqueurs.set(k, L.marker(ms[0].coord, {icon}).addTo(layer)
-      .bindPopup(ms.map(infos).join('<hr>'), {maxHeight: 250}));
+    const txt = ms.slice(0, 3).map(m => m.num).join(', ') + (ms.length > 3 ? '…' : '');
+    marques.set(k, L.marker(ms[0].coord, {icon: L.divIcon({className: 'num', iconSize: [0, 0], html: '<span>' + txt + '</span>'})})
+      .addTo(layer).bindPopup(ms.map(infos).join('<hr>'), {maxHeight: 250}));
   });
-  list.forEach(m => {
-    const div = document.createElement('div');
-    div.className = 'item';
-    div.innerHTML = infos(m) + (m.coord ? '' : '<br><i>Lieu non localisé</i>');
-    div.onclick = () => {
+  // Sans date d'inscription à venir : toujours en fin de tableau
+  const rows = [...list].sort((a, b) => {
+    const x = a[tri], y = b[tri];
+    if (!x || !y) return (!x) - (!y) || a.num - b.num;
+    return sens * x.localeCompare(y) || a.num - b.num;
+  });
+  $('corps').innerHTML = '';
+  rows.forEach(m => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = '<td><b>' + m.num + '</b></td><td>' + fr(m.debut) + '</td><td><b>' + esc(m.nom) + '</b><br>' +
+      esc(m.lieu) + ' (' + m.pays + ') · ' + esc(m.discipline) + ' · niv. ' + esc(m.niveau) + '</td><td>' + insc(m) + '</td>';
+    tr.onclick = () => {
       if (!m.coord) return;
       map.setView(m.coord, 9);
-      marqueurs.get(m.coord.join(',')).openPopup();
+      marques.get(m.coord.join()).openPopup();
     };
-    liste.appendChild(div);
+    $('corps').appendChild(tr);
   });
+  document.querySelectorAll('th[data-tri]').forEach(th => {
+    th.textContent = th.textContent.replace(/ [▲▼]/, '') + (th.dataset.tri === tri ? (sens > 0 ? ' ▲' : ' ▼') : '');
+  });
+  $('resume').textContent = 'Pays : ' + ([...choisis].join(', ') || 'aucun');
+  const pts = list.filter(m => m.coord).map(m => m.coord);
+  if (recadrer && pts.length) map.fitBounds(pts, {padding: [30, 30], maxZoom: 7});
 }
-fetch('matches.json', {cache: 'no-store'}).then(r => r.json()).then(j => { data = j; draw(); });
-[disc, niv, futur].forEach(e => e.onchange = draw);
+document.querySelectorAll('th[data-tri]').forEach(th => th.onclick = () => {
+  sens = tri === th.dataset.tri ? -sens : 1;
+  tri = th.dataset.tri;
+  draw();
+});
+['disc', 'niv', 'futur'].forEach(id => $(id).onchange = () => draw());
+fetch('matches.json', {cache: 'no-store'}).then(r => r.json()).then(j => {
+  data = j.filter(m => m.pays);
+  [...new Set(data.map(m => m.pays))].sort().forEach(p => {
+    const l = document.createElement('label');
+    l.innerHTML = '<input type="checkbox"' + (p === 'FRA' ? ' checked' : '') + '> ' + p;
+    l.firstChild.onchange = e => { e.target.checked ? choisis.add(p) : choisis.delete(p); draw(true); };
+    $('pays').appendChild(l);
+  });
+  draw();
+});
 </script></body></html>
