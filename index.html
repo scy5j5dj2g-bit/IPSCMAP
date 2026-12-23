@@ -15,6 +15,7 @@
  th,td{padding:6px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
  th{position:sticky;top:0;background:#f3f3f3} th[data-tri]{cursor:pointer}
  tbody tr{cursor:pointer} tbody tr:hover{filter:brightness(.95)}
+ .new{background:#c0392b;color:#fff;font-size:9px;font-weight:bold;padding:1px 4px;border-radius:3px}
  tr.ouvert{background:#c8e6c9} tr.date{background:#ffcc80}
  .num span{display:inline-block;transform:translate(-50%,-50%);white-space:nowrap;background:#c0392b;color:#fff;
    font-weight:bold;font-size:12px;padding:3px 7px;border-radius:14px;border:2px solid #fff;box-shadow:0 1px 4px #0008}
@@ -46,9 +47,10 @@ const metro = m => m.pays !== 'FRA' || (m.coord
 const insc = m => m.inscription ? 'le ' + fr(m.inscription) + (m.heure ? ' à ' + esc(m.heure) : '')
   : m.remplissage ? 'Ouvert (' + esc(m.remplissage) + ')' : 'Attente de date';
 const lien = m => /^https?:/.test(m.lien) ? ' <a href="' + esc(m.lien) + '" target="_blank" rel="noopener" title="Page du match">🔗</a>' : '';
-const infos = m => '<b>' + m.num + '. ' + esc(m.nom) + '</b>' + lien(m) + '<br>' + esc(m.lieu) + ' (' + m.pays + ')<br>' +
-  fr(m.debut) + (m.fin !== m.debut ? ' au ' + fr(m.fin) : '') + '<br>' + esc(m.discipline) +
-  ' · niveau ' + esc(m.niveau) + ' · ' + esc(m.statut) + '<br>Inscription : ' + insc(m);
+const neuf = (m, c) => m.maj && m.maj[c] && Date.now() - Date.parse(m.maj[c]) < 7 * 864e5 ? ' <span class="new">NEW</span>' : '';
+const infos = m => '<b>' + m.num + '. ' + esc(m.nom) + '</b>' + neuf(m, 'nouveau') + lien(m) + neuf(m, 'lien') + '<br>' + esc(m.lieu) + ' (' + m.pays + ')' + neuf(m, 'lieu') + '<br>' +
+  fr(m.debut) + (m.fin !== m.debut ? ' au ' + fr(m.fin) : '') + neuf(m, 'debut') + '<br>' + esc(m.discipline) +
+  ' · niveau ' + esc(m.niveau) + neuf(m, 'niveau') + ' · ' + esc(m.statut) + neuf(m, 'statut') + '<br>Inscription : ' + insc(m) + neuf(m, 'insc');
 
 function draw(recadrer) {
   const today = new Date().toISOString().slice(0, 10), d = $('disc').value, n = $('niv').value;
@@ -75,8 +77,9 @@ function draw(recadrer) {
   rows.forEach(m => {
     const tr = document.createElement('tr');
     tr.className = m.inscription ? 'date' : m.remplissage ? 'ouvert' : '';
-    tr.innerHTML = '<td><b>' + m.num + '</b></td><td>' + fr(m.debut) + '</td><td><b>' + esc(m.nom) + '</b>' + lien(m) + '<br>' +
-      esc(m.lieu) + ' (' + m.pays + ') · ' + esc(m.discipline) + ' · niv. ' + esc(m.niveau) + '</td><td>' + insc(m) + '</td>';
+    tr.innerHTML = '<td><b>' + m.num + '</b></td><td>' + fr(m.debut) + neuf(m, 'debut') + '</td><td><b>' + esc(m.nom) + '</b>' + neuf(m, 'nouveau') + lien(m) + neuf(m, 'lien') + '<br>' +
+      esc(m.lieu) + ' (' + m.pays + ')' + neuf(m, 'lieu') + ' · ' + esc(m.discipline) + ' · niv. ' + esc(m.niveau) + neuf(m, 'niveau') +
+      (neuf(m, 'statut') ? ' · ' + esc(m.statut) + neuf(m, 'statut') : '') + '</td><td>' + insc(m) + neuf(m, 'insc') + '</td>';
     tr.onclick = e => {
       if (e.target.closest('a')) return;
       if (!m.coord) return;

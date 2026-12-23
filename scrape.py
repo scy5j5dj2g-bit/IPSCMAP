@@ -76,6 +76,44 @@ try:
     old = json.load(open('matches.json', encoding='utf-8'))
 except FileNotFoundError:
     old = []
+# Badges NEW : on note la date de chaque changement et on la garde 7 jours
+jour = datetime.date.today()
+
+def etat(m, champ):
+    if champ == 'insc':
+        if m.get('inscription'):
+            return m['inscription'] + m.get('heure', '')
+        return 'ouvert' if m.get('remplissage') else ''
+    return m.get(champ)
+
+exact, proche = {}, {}
+for o in old:
+    if 'pays' in o:
+        k = (o['pays'], o['nom'], o['discipline'])
+        exact[k + (o['debut'],)] = o
+        proche.setdefault(k, []).append(o)
+
+for m in matches:
+    if not exact:
+        break
+    k = (m['pays'], m['nom'], m['discipline'])
+    o = exact.get(k + (m['debut'],)) or (proche[k][0] if len(proche.get(k, [])) == 1 else None)
+    if o is None:
+        m['maj'] = {'nouveau': jour.isoformat()}
+        continue
+    maj = {c: d for c, d in o.get('maj', {}).items()
+           if (jour - datetime.date.fromisoformat(d)).days < 7}
+    for champ in ('debut', 'fin', 'lieu', 'niveau', 'statut', 'insc', 'lien'):
+        # un champ ajouté par une nouvelle version du script n'est pas une nouveauté
+        if champ in ('insc', 'lien'):
+            connu = 'heure' in o if champ == 'insc' else 'lien' in o
+        else:
+            connu = champ in o
+        if connu and etat(o, champ) != etat(m, champ):
+            maj['debut' if champ == 'fin' else champ] = jour.isoformat()
+    if maj:
+        m['maj'] = maj
+
 json.dump(matches, open('matches.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(matches), 'matchs,', len({m['pays'] for m in matches}), 'pays')
 
