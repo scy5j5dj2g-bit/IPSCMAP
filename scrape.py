@@ -25,13 +25,12 @@ def geocode(place):
     return geocache[place]
 
 def parse_dates(text):
-    # formats : 03.–05.07.2026 ou 12.12.2026
-    m = re.match(r'(\d{2})\.(?:–(\d{2})\.)?(\d{2})\.(\d{4})', text.replace('–', '–').strip())
+    m = re.match(r'(\d{2})\.(?:(\d{2})\.)?(?:\s*[–-]\s*(\d{2})\.(\d{2})\.)?(\d{4})', text.strip())
     if not m:
         return None, None
-    d1, d2, mo, y = m.groups()
-    start = f'{y}-{mo}-{d1}'
-    end = f'{y}-{mo}-{d2 or d1}'
+    d1, m1, d2, m2, y = m.groups()
+    start = f'{y}-{m1 or m2}-{d1}'
+    end = f'{y}-{m2 or m1}-{d2 or d1}'
     return start, end
 
 html = requests.get(URL, headers=UA, timeout=30).text
