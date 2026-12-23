@@ -1,5 +1,5 @@
 import json, os, re, datetime
-from urllib.parse import unquote
+from urllib.parse import unquote, urljoin
 import requests
 from bs4 import BeautifulSoup
 
@@ -26,10 +26,10 @@ lignes = []
 for url in URLS:
     r = requests.get(url, headers=UA, timeout=60)
     r.raise_for_status()
-    lignes += BeautifulSoup(r.text, 'html.parser').find_all('tr')
+    lignes += [(url, tr) for tr in BeautifulSoup(r.text, 'html.parser').find_all('tr')]
 
 matches, vus = [], set()
-for tr in lignes:
+for url, tr in lignes:
     td = tr.find_all('td', recursive=False)
     if len(td) < 7:
         continue
@@ -44,8 +44,13 @@ for tr in lignes:
         c = re.search(r'maps/place/\s*(-?\d+(?:\.\d+)?)\s*,[\s+]*(-?\d+(?:\.\d+)?)', unquote(a['href']))
         if c:
             coord = [float(c[1]), float(c[2])]
+    lien = ''
+    for a in td[3].find_all('a', href=True):
+        h = urljoin(url, a['href'])
+        if h.startswith('http') and (a.get_text(strip=True) or not lien):
+            lien = h
     util = txt[7] if len(txt) > 7 else ''
-    m = {'discipline': txt[0], 'niveau': txt[1], 'pays': flag[1], 'nom': txt[3],
+    m = {'lien': lien, 'discipline': txt[0], 'niveau': txt[1], 'pays': flag[1], 'nom': txt[3],
          'lieu': txt[4], 'debut': debut, 'fin': fin, 'statut': txt[6],
          'inscription': parse_insc(util),
          'remplissage': util if util.endswith('%') else '', 'coord': coord}

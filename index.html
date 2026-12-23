@@ -22,7 +22,7 @@
 </style></head><body>
 <div id="bar">
  <details><summary id="resume">Pays</summary><div id="pays"></div></details>
- <select id="disc"><option value="">Toutes disciplines</option><option selected>HG</option><option>PCC</option><option>SG</option><option>RF</option><option>MR</option></select>
+ <select id="disc"><option value="">Toutes disciplines</option><option>HG</option><option>PCC</option><option>SG</option><option>RF</option><option>MR</option></select>
  <select id="niv"><option value="">Tous niveaux</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
  <label><input type="checkbox" id="futur" checked> À venir seulement</label>
 </div>
@@ -45,7 +45,8 @@ const metro = m => m.pays !== 'FRA' || (m.coord
   : !/guadeloupe|martinique|guyane|réunion|mayotte|calédonie|polynésie|tahiti/i.test(m.lieu));
 const insc = m => m.inscription ? 'le ' + fr(m.inscription)
   : m.remplissage ? 'Ouvert (' + esc(m.remplissage) + ')' : 'Attente de date';
-const infos = m => '<b>' + m.num + '. ' + esc(m.nom) + '</b><br>' + esc(m.lieu) + ' (' + m.pays + ')<br>' +
+const lien = m => /^https?:/.test(m.lien) ? ' <a href="' + esc(m.lien) + '" target="_blank" rel="noopener" title="Page du match">🔗</a>' : '';
+const infos = m => '<b>' + m.num + '. ' + esc(m.nom) + '</b>' + lien(m) + '<br>' + esc(m.lieu) + ' (' + m.pays + ')<br>' +
   fr(m.debut) + (m.fin !== m.debut ? ' au ' + fr(m.fin) : '') + '<br>' + esc(m.discipline) +
   ' · niveau ' + esc(m.niveau) + ' · ' + esc(m.statut) + '<br>Inscription : ' + insc(m);
 
@@ -74,9 +75,10 @@ function draw(recadrer) {
   rows.forEach(m => {
     const tr = document.createElement('tr');
     tr.className = m.inscription ? 'date' : m.remplissage ? 'ouvert' : '';
-    tr.innerHTML = '<td><b>' + m.num + '</b></td><td>' + fr(m.debut) + '</td><td><b>' + esc(m.nom) + '</b><br>' +
+    tr.innerHTML = '<td><b>' + m.num + '</b></td><td>' + fr(m.debut) + '</td><td><b>' + esc(m.nom) + '</b>' + lien(m) + '<br>' +
       esc(m.lieu) + ' (' + m.pays + ') · ' + esc(m.discipline) + ' · niv. ' + esc(m.niveau) + '</td><td>' + insc(m) + '</td>';
-    tr.onclick = () => {
+    tr.onclick = e => {
+      if (e.target.closest('a')) return;
       if (!m.coord) return;
       map.setView(m.coord, 9);
       marques.get(m.coord.join()).openPopup();
