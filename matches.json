@@ -1,262 +1,2914 @@
 [
  {
-  "discipline": "HG, PCC",
-  "niveau": "3",
-  "nom": "EG-CZ Cup 2026",
-  "lieu": "Quimper",
-  "debut": "2026-12-03",
-  "fin": "2026-12-06",
-  "statut": "",
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "15. Dudweiler Feierabendmatch",
+  "lieu": "Dudweiler",
+  "debut": "2026-11-26",
+  "fin": "2026-11-26",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
   "coord": [
-   47.9960325,
-   -4.1024782
+   49.28318995787363,
+   7.042510826780196
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Bodensee Vikings PCC",
+  "lieu": "Friedrichshafen",
+  "debut": "2026-11-27",
+  "fin": "2026-11-29",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
   ]
  },
  {
   "discipline": "HG",
   "niveau": "2",
+  "pays": "GER",
+  "nom": "Bodensee Vikings",
+  "lieu": "Friedrichshafen",
+  "debut": "2026-11-27",
+  "fin": "2026-11-29",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "11th PSC Challenge 2026",
+  "lieu": "Karlstadt",
+  "debut": "2026-11-27",
+  "fin": "2026-11-29",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FSG Schongau - Quartalsmatch 4-26",
+  "lieu": "Schongau",
+  "debut": "2026-11-28",
+  "fin": "2026-11-29",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   47.81831285619486,
+   10.925517584368682
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "The Last Waltz 2026",
+  "lieu": "Zeulenroda",
+  "debut": "2026-11-28",
+  "fin": "2026-11-28",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.64320296772731,
+   12.006473410512703
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "King of Sloth Series II/VI",
+  "lieu": "Lichtenfels",
+  "debut": "2026-11-30",
+  "fin": "2026-11-30",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Hubertus Nikolausmatch 2026 PCC",
+  "lieu": "St. Wendel",
+  "debut": "2026-12-03",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.47321817606037,
+   7.145531517896599
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Hubertus Nikolausmatch 2026 Handgun",
+  "lieu": "St. Wendel",
+  "debut": "2026-12-03",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.47321817606037,
+   7.145531517896599
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Floßwald Winter Challenge",
+  "lieu": "Hofheim",
+  "debut": "2026-12-04",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.08873559330772,
+   8.430598142360186
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FSC Weihnachtsmatch 2026",
+  "lieu": "Brand-Erbisdorf",
+  "debut": "2026-12-04",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.8466862421844,
+   13.29948463314873
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Berlin LLZ Weihnachts Cup 5 Level II Match (offene...",
+  "lieu": "Berlin",
+  "debut": "2026-12-04",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   52.567666793202115,
+   13.213915386355715
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "4. PengPeng Parchim Nikolausi HG Match",
+  "lieu": "Parchim",
+  "debut": "2026-12-04",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Weihnachtsmatch 2026",
+  "lieu": "Schwentinental",
+  "debut": "2026-12-05",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   54.2834687171688,
+   10.244295527697235
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - KnechtRuprecht",
+  "lieu": "Philippsburg",
+  "debut": "2026-12-05",
+  "fin": "2026-12-06",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG, PCC, MR",
+  "niveau": "3",
+  "pays": "ESP",
+  "nom": "Tenerife Open 2026",
+  "lieu": "Tenerife",
+  "debut": "2026-12-11",
+  "fin": "2026-12-13",
+  "statut": "",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   28.495495193004768,
+   -16.3076376839151
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "IPSC goes Cinema 12th Edition",
+  "lieu": "Rehden",
+  "debut": "2026-12-12",
+  "fin": "2026-12-13",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   52.609585252271216,
+   8.494714483039909
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "1. IPSC Kelstermatch",
+  "lieu": "Kelsterbach",
+  "debut": "2026-12-12",
+  "fin": "2026-12-13",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.07075715097317,
+   8.530744727017131
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "FRA",
   "nom": "TSV Départemental Martinique 2026",
   "lieu": "Martinique",
   "debut": "2026-12-12",
   "fin": "2026-12-12",
   "statut": "",
+  "inscription": null,
+  "remplissage": "",
   "coord": [
-   14.6113732,
-   -60.9620777
+   14.666203834625042,
+   -61.08868846024869
   ]
  },
  {
   "discipline": "HG",
   "niveau": "2",
+  "pays": "GER",
+  "nom": "Frozen Ground 2026",
+  "lieu": "Mellrichstadt",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.42530393081347,
+   10.328680393253132
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FBG X-Mas Fun 2026",
+  "lieu": "Philippsburg",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "PCC, MR",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Frozen Ground PCC/MR 2026",
+  "lieu": "Mellrichstadt",
+  "debut": "2026-12-13",
+  "fin": "2026-12-13",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.42530393081347,
+   10.328680393253132
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Ulmer Münster Cup",
+  "lieu": "Ulm",
+  "debut": "2026-12-18",
+  "fin": "2026-12-20",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   48.433613344261076,
+   9.985789782663874
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Crazy Rudolph Match",
+  "lieu": "Lichtenfels",
+  "debut": "2026-12-18",
+  "fin": "2026-12-20",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Christkindmatch 2026",
+  "lieu": "Philippsburg",
+  "debut": "2026-12-18",
+  "fin": "2026-12-20",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Load and Make Ready 9",
+  "lieu": "Kaltenkirchen",
+  "debut": "2026-12-19",
+  "fin": "2026-12-20",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.82289897159105,
+   9.984022183329003
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "12. Target & Friends Vereinsmatch",
+  "lieu": "Quickborn",
+  "debut": "2026-12-19",
+  "fin": "2026-12-19",
+  "statut": "Results",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.72264043637717,
+   9.934891500212803
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "STW Neujahrsschießen by Practical Shooting Solutio...",
+  "lieu": "Vaihingen an der Enz",
+  "debut": "2027-01-01",
+  "fin": "2027-01-03",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "95%",
+  "coord": [
+   48.94230567494967,
+   8.96075999832672
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Level II Series - Beginners IX 2026",
+  "lieu": "Düsseldorf",
+  "debut": "2027-01-06",
+  "fin": "2027-01-07",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "LM LV4 2027 Prd, PdO",
+  "lieu": "Düsseldorf",
+  "debut": "2027-01-08",
+  "fin": "2027-01-10",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "SUI",
+  "nom": "3. Scorpion Cup",
+  "lieu": "Brugg",
+  "debut": "2027-01-14",
+  "fin": "2027-01-17",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "107%",
+  "coord": [
+   47.47353322173691,
+   8.195926502971863
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Beginner Match M-V Handgun 2027",
+  "lieu": "Parchim",
+  "debut": "2027-01-16",
+  "fin": "2027-01-17",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "133%",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Beginner Match M-V PCC 2027",
+  "lieu": "Parchim",
+  "debut": "2027-01-16",
+  "fin": "2027-01-17",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "150%",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FBG „Michael-Baten-Cup“ 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-01-16",
+  "fin": "2027-01-17",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "111%",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "MR",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "SVH Winterrange Minirifle 2027",
+  "lieu": "Bexbach",
+  "debut": "2027-01-16",
+  "fin": "2027-01-17",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "102%",
+  "coord": [
+   49.361802846246455,
+   7.269578126772617
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "19th IPSC HG Level I Match",
+  "lieu": "Ulm",
+  "debut": "2027-01-17",
+  "fin": "2027-01-17",
+  "statut": "final",
+  "inscription": "2027-01-15",
+  "remplissage": "",
+  "coord": [
+   48.433613344261076,
+   9.985789782663874
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Snowflurry 2027",
+  "lieu": "Zeulenroda",
+  "debut": "2027-01-23",
+  "fin": "2027-01-23",
+  "statut": "pending",
+  "inscription": null,
+  "remplissage": "140%",
+  "coord": [
+   50.64320296772731,
+   12.006473410512703
+  ]
+ },
+ {
+  "discipline": "HG, PCC, MR",
+  "niveau": "3",
+  "pays": "ESP",
+  "nom": "Tenerife Masters Frontera 2027",
+  "lieu": "Tenerife",
+  "debut": "2027-01-23",
+  "fin": "2027-01-24",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "49%",
+  "coord": [
+   28.495495193004768,
+   -16.3076376839151
+  ]
+ },
+ {
+  "discipline": "RF, PCC, ASS, MR",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Winterrange 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-01-23",
+  "fin": "2027-01-24",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "27%",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "King of Sloth Series III/VI",
+  "lieu": "Lichtenfels",
+  "debut": "2027-01-25",
+  "fin": "2027-01-25",
+  "statut": "pending",
+  "inscription": "2027-01-24",
+  "remplissage": "",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Berlin LLZ KMR Cup 1 Level III Match 2027",
+  "lieu": "Berlin",
+  "debut": "2027-01-28",
+  "fin": "2027-01-31",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "113%",
+  "coord": [
+   52.567666793202115,
+   13.213915386355715
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "LM LV4 2027 Std, Clc, Rev, Opn, Opt",
+  "lieu": "Düsseldorf",
+  "debut": "2027-01-29",
+  "fin": "2027-01-31",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Neckartal-Cup 2027 mit TWT",
+  "lieu": "Esslingen",
+  "debut": "2027-01-29",
+  "fin": "2027-01-31",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "115%",
+  "coord": [
+   48.7148127519755,
+   9.358001259610443
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "BDS M-V Winter Open Handgun 2027",
+  "lieu": "Parchim",
+  "debut": "2027-02-05",
+  "fin": "2027-02-07",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "127%",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "LV2 LM IPSC 2027 - Part 1, Prd, PdO, Rev (German A...",
+  "lieu": "Quickborn",
+  "debut": "2027-02-05",
+  "fin": "2027-02-07",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "107%",
+  "coord": [
+   53.72257436153481,
+   9.935002926893779
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "VDS meets SNS Vol. 10 PCC-Edition",
+  "lieu": "Calw",
+  "debut": "2027-02-05",
+  "fin": "2027-02-07",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "105%",
+  "coord": [
+   48.72784815698562,
+   8.670498443898774
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - FairyTales",
+  "lieu": "Philippsburg",
+  "debut": "2027-02-06",
+  "fin": "2027-02-07",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "107%",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "SG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "2nd IPSC Shotgun Level I Match",
+  "lieu": "Ulm",
+  "debut": "2027-02-07",
+  "fin": "2027-02-07",
+  "statut": "final",
+  "inscription": "2027-01-31",
+  "remplissage": "",
+  "coord": [
+   48.433613344261076,
+   9.985789782663874
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "3. Merkendorfer Level II PCC Match",
+  "lieu": "Merkendorf",
+  "debut": "2027-02-12",
+  "fin": "2027-02-14",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "109%",
+  "coord": [
+   49.19637769496055,
+   10.70044578759954
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "FRA",
   "nom": "Atlas JMD Cup 2027",
   "lieu": "L'Isle-sur-la-Sorgue",
   "debut": "2027-02-12",
   "fin": "2027-02-14",
-  "statut": "définitif",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "124%",
   "coord": [
-   43.9185354,
-   5.0515385
+   43.89833490198607,
+   5.0627552322539975
   ]
  },
  {
   "discipline": "HG",
-  "niveau": "3",
-  "nom": "Black Beard Trophy 2027",
-  "lieu": "Guadeloupe",
-  "debut": "2027-03-17",
-  "fin": "2027-03-21",
-  "statut": "",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "2027 Parchim After Work Beginner Match",
+  "lieu": "Parchim",
+  "debut": "2027-02-13",
+  "fin": "2027-02-13",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "140%",
   "coord": [
-   16.2528827,
-   -61.5686855
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "2027 Parchim Indoor Masters 1",
+  "lieu": "Parchim",
+  "debut": "2027-02-13",
+  "fin": "2027-02-14",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "160%",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "1. Vereinsmatch SG Münster e.V. 2027",
+  "lieu": "Borgholzhausen",
+  "debut": "2027-02-18",
+  "fin": "2027-02-18",
+  "statut": "final",
+  "inscription": "2027-01-03",
+  "remplissage": "",
+  "coord": [
+   52.089767063911836,
+   8.270655811792997
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Classifiers only",
+  "lieu": "Külsheim",
+  "debut": "2027-02-19",
+  "fin": "2027-02-20",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "102%",
+  "coord": [
+   49.66440900691765,
+   9.542042722137664
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Expectant Easter Bunny Match",
+  "lieu": "Lichtenfels",
+  "debut": "2027-02-19",
+  "fin": "2027-02-21",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "92%",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
   ]
  },
  {
   "discipline": "PCC",
   "niveau": "3",
-  "nom": "Black Beard Trophy PCC 2027",
-  "lieu": "Guadeloupe",
-  "debut": "2027-03-17",
-  "fin": "2027-03-21",
-  "statut": "",
+  "pays": "GER",
+  "nom": "LM LV4 2027 PCC",
+  "lieu": "Düsseldorf",
+  "debut": "2027-02-19",
+  "fin": "2027-02-21",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
   "coord": [
-   16.2528827,
-   -61.5686855
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Offene IPSC-LM Niedersachsen und Bremen 2027 Part ...",
+  "lieu": "Bremen",
+  "debut": "2027-02-20",
+  "fin": "2027-02-21",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.054357105861236,
+   8.807744968888827
+  ]
+ },
+ {
+  "discipline": "MR",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "1.Abstatter MiniRifle Cup",
+  "lieu": "Abstatt",
+  "debut": "2027-02-27",
+  "fin": "2027-02-27",
+  "statut": "final",
+  "inscription": "2027-01-06",
+  "remplissage": "",
+  "coord": [
+   49.069274463611954,
+   9.28824622702695
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "LV2 LM IPSC 2027 - Part 2, Std, Opn, Clc, Optics (...",
+  "lieu": "Quickborn",
+  "debut": "2027-03-05",
+  "fin": "2027-03-07",
+  "statut": "final",
+  "inscription": "2027-01-04",
+  "remplissage": "",
+  "coord": [
+   53.72257436153481,
+   9.935002926893779
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FSG Schongau - Quartalsmatch 1-27",
+  "lieu": "Schongau",
+  "debut": "2027-03-06",
+  "fin": "2027-03-07",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   47.81831285619486,
+   10.925517584368682
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - Las Vegas",
+  "lieu": "Philippsburg",
+  "debut": "2027-03-06",
+  "fin": "2027-03-07",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "104%",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "3rd CamPro Cup 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-03-12",
+  "fin": "2027-03-14",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG-KK",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Offene LM LV12 IPSC KK Pistole 2027",
+  "lieu": "Brand-Erbisdorf",
+  "debut": "2027-03-12",
+  "fin": "2027-03-14",
+  "statut": "final",
+  "inscription": "2027-01-03",
+  "remplissage": "",
+  "coord": [
+   50.8466862421844,
+   13.29948463314873
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "2. IPSC Kelstermatch",
+  "lieu": "Kelsterbach",
+  "debut": "2027-03-13",
+  "fin": "2027-03-14",
+  "statut": "final",
+  "inscription": "2027-01-05",
+  "remplissage": "",
+  "coord": [
+   50.07075715097317,
+   8.530744727017131
+  ]
+ },
+ {
+  "discipline": "HG-KK",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Landesmeisterschaft M-V Handgun KK 2027",
+  "lieu": "Parchim",
+  "debut": "2027-03-13",
+  "fin": "2027-03-14",
+  "statut": "pending",
+  "inscription": null,
+  "remplissage": "64%",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "MR",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Landesmeisterschaft M-V Mini Rifle 2027",
+  "lieu": "Parchim",
+  "debut": "2027-03-13",
+  "fin": "2027-03-14",
+  "statut": "pending",
+  "inscription": null,
+  "remplissage": "93%",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "12th PSC Challenge 2027",
+  "lieu": "Karlstadt",
+  "debut": "2027-03-19",
+  "fin": "2027-03-21",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "127%",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Fail Better Next Time 2027",
+  "lieu": "Maxhütte-Haidhof",
+  "debut": "2027-03-19",
+  "fin": "2027-03-21",
+  "statut": "pending",
+  "inscription": "2027-02-01",
+  "remplissage": "",
+  "coord": [
+   49.18618209475551,
+   12.090357927096413
   ]
  },
  {
   "discipline": "HG, PCC",
   "niveau": "2",
+  "pays": "FRA",
   "nom": "Arras SpringCup 2027",
   "lieu": "Arras",
   "debut": "2027-03-20",
   "fin": "2027-03-21",
-  "statut": "définitif",
+  "statut": "final",
+  "inscription": "2026-12-28",
+  "remplissage": "",
   "coord": [
-   50.291048,
-   2.7772211
+   50.29231775911381,
+   2.7593979055178517
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Helmbrechts-Cup Half-Life Frühling 2027",
+  "lieu": "Helmbrechts",
+  "debut": "2027-03-20",
+  "fin": "2027-03-21",
+  "statut": "final",
+  "inscription": "2027-01-01",
+  "remplissage": "",
+  "coord": [
+   50.241877134126376,
+   11.722658484806193
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "IPSC goes Cinema 13th Edition",
+  "lieu": "Rehden",
+  "debut": "2027-03-20",
+  "fin": "2027-03-21",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   52.609585252271216,
+   8.494714483039909
   ]
  },
  {
   "discipline": "SG",
   "niveau": "3",
+  "pays": "FRA",
   "nom": "Selongey Baret Shotgun Cup 2027",
   "lieu": "Selongey",
   "debut": "2027-03-27",
   "fin": "2027-03-28",
-  "statut": "définitif",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "73%",
   "coord": [
-   47.5873754,
-   5.1868262
+   47.5609025113548,
+   5.1961433174994
   ]
  },
  {
-  "discipline": "HG, PCC",
+  "discipline": "RF",
   "niveau": "3",
-  "nom": "Phoenix Trophy 2027",
-  "lieu": "Vertus",
-  "debut": "2027-04-09",
-  "fin": "2027-04-11",
-  "statut": "",
+  "pays": "POL",
+  "nom": "Delta 360 Cup Rifle",
+  "lieu": "Wiechlice",
+  "debut": "2027-04-02",
+  "fin": "2027-04-03",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "97%",
   "coord": [
-   48.9021524,
-   3.9985238
+   51.560503,
+   15.593642
   ]
  },
  {
-  "discipline": "HG",
+  "discipline": "MR",
   "niveau": "3",
-  "nom": "Occitan Cup Meauzac 2027",
-  "lieu": "Meauzac",
-  "debut": "2027-04-17",
-  "fin": "2027-04-18",
-  "statut": "définitif",
+  "pays": "POL",
+  "nom": "Delta 360 Cup Minirifle",
+  "lieu": "Wiechlice",
+  "debut": "2027-04-02",
+  "fin": "2027-04-04",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "64%",
   "coord": [
-   44.0890352,
-   1.2400417
-  ]
- },
- {
-  "discipline": "HG, PCC",
-  "niveau": "3",
-  "nom": "TSCA Deep Water Cup HG & PCC 2027",
-  "lieu": "Saint Jean de Marsacq",
-  "debut": "2027-05-07",
-  "fin": "2027-05-09",
-  "statut": "définitif",
-  "coord": [
-   43.6249983,
-   -1.2573335
-  ]
- },
- {
-  "discipline": "HG, PCC",
-  "niveau": "2",
-  "nom": "Racan HG & PCC Trophy 2027",
-  "lieu": "Saint Paterne Racan",
-  "debut": "2027-05-15",
-  "fin": "2027-05-17",
-  "statut": "définitif",
-  "coord": [
-   47.6023014,
-   0.4840548
+   51.560503,
+   15.593642
   ]
  },
  {
   "discipline": "SG",
   "niveau": "3",
-  "nom": "Phoenix Shotgun Trophy 2027",
-  "lieu": "Vertus",
-  "debut": "2027-05-29",
-  "fin": "2027-05-30",
-  "statut": "",
+  "pays": "POL",
+  "nom": "Delta 360 Cup Shotgun",
+  "lieu": "Wiechlice",
+  "debut": "2027-04-02",
+  "fin": "2027-04-04",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "94%",
   "coord": [
-   48.9021524,
-   3.9985238
+   51.560503,
+   15.593642
   ]
  },
  {
   "discipline": "HG",
   "niveau": "3",
-  "nom": "Match des Gônes 2027",
-  "lieu": "Saint Priest",
-  "debut": "2027-06-11",
-  "fin": "2027-06-13",
-  "statut": "définitif",
+  "pays": "GER",
+  "nom": "RLP Open 2027 powered by Arma Zeka",
+  "lieu": "Philippsburg",
+  "debut": "2027-04-02",
+  "fin": "2027-04-04",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "122%",
   "coord": [
-   44.7177,
-   4.54685
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "After Easter Handgun",
+  "lieu": "Estenfeld",
+  "debut": "2027-04-03",
+  "fin": "2027-04-03",
+  "statut": "planned",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.82044983534925,
+   10.009960242397101
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "After Easter PCC",
+  "lieu": "Estenfeld",
+  "debut": "2027-04-05",
+  "fin": "2027-04-06",
+  "statut": "planned",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.82044983534925,
+   10.009960242397101
+  ]
+ },
+ {
+  "discipline": "Mini-RF",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "After Easter Mini-Rifle",
+  "lieu": "Estenfeld",
+  "debut": "2027-04-07",
+  "fin": "2027-04-07",
+  "statut": "planned",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.82044983534925,
+   10.009960242397101
   ]
  },
  {
   "discipline": "HG",
   "niveau": "3",
-  "nom": "Uzes Cup 2027",
-  "lieu": "Saint-Siffret",
-  "debut": "2027-06-25",
-  "fin": "2027-06-27",
-  "statut": "définitif",
+  "pays": "POL",
+  "nom": "Delta 360 Cup Handgun",
+  "lieu": "Wiechlice",
+  "debut": "2027-04-09",
+  "fin": "2027-04-11",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "89%",
   "coord": [
-   44.0160913,
-   4.4663701
-  ]
- },
- {
-  "discipline": "HG, PCC",
-  "niveau": "2",
-  "nom": "The Fox's Five",
-  "lieu": "Tinqueux",
-  "debut": "2027-07-10",
-  "fin": "2027-07-11",
-  "statut": "définitif",
-  "coord": [
-   49.2479272,
-   3.9861411
+   51.560503,
+   15.593642
   ]
  },
  {
   "discipline": "PCC",
   "niveau": "3",
-  "nom": "CDF PCC 2027",
-  "lieu": "Châteauroux",
-  "debut": "2027-07-26",
-  "fin": "2027-07-27",
-  "statut": "",
+  "pays": "POL",
+  "nom": "Delta 360 Cup PCC",
+  "lieu": "Wiechlice",
+  "debut": "2027-04-09",
+  "fin": "2027-04-11",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "64%",
   "coord": [
-   46.8203785,
-   1.6770956
+   51.560503,
+   15.593642
+  ]
+ },
+ {
+  "discipline": "SG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Shotgun Cup 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-04-09",
+  "fin": "2027-04-11",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - Trigger Bunny",
+  "lieu": "Philippsburg",
+  "debut": "2027-04-10",
+  "fin": "2027-04-11",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "58%",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Berlin LLZ PCC Cup 2 Level III Match 2027",
+  "lieu": "Berlin",
+  "debut": "2027-04-16",
+  "fin": "2027-04-18",
+  "statut": "final",
+  "inscription": "2027-02-07",
+  "remplissage": "",
+  "coord": [
+   52.567666793202115,
+   13.213915386355715
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Landesmeisterschaft LV6 Handgun 2027",
+  "lieu": "Gersfeld",
+  "debut": "2027-04-16",
+  "fin": "2027-04-18",
+  "statut": "final",
+  "inscription": "2027-01-31",
+  "remplissage": "",
+  "coord": [
+   50.44761527147309,
+   9.910133854061145
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "The Ignition 2027",
+  "lieu": "Leipzig",
+  "debut": "2027-04-16",
+  "fin": "2027-04-18",
+  "statut": "final",
+  "inscription": "2027-01-10",
+  "remplissage": "",
+  "coord": [
+   51.35011885814515,
+   12.334602284153723
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "2027 Parchim After Work Beginner Match II",
+  "lieu": "Parchim",
+  "debut": "2027-04-17",
+  "fin": "2027-04-17",
+  "statut": "pending",
+  "inscription": "2027-02-21",
+  "remplissage": "",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "2027 Charity Match Schützen Helfen",
+  "lieu": "Philippsburg",
+  "debut": "2027-04-17",
+  "fin": "2027-04-18",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "100%",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "2027 Parchim Indoor Masters 2",
+  "lieu": "Parchim",
+  "debut": "2027-04-17",
+  "fin": "2027-04-18",
+  "statut": "pending",
+  "inscription": "2027-01-15",
+  "remplissage": "",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Level II Series - Beginners X 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-04-23",
+  "fin": "2027-04-24",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Siegerland Challenge part II",
+  "lieu": "Burbach",
+  "debut": "2027-04-23",
+  "fin": "2027-04-25",
+  "statut": "final",
+  "inscription": "2027-03-23",
+  "remplissage": "",
+  "coord": [
+   50.75450997719177,
+   8.095755927211275
   ]
  },
  {
   "discipline": "HG",
   "niveau": "3",
-  "nom": "CDF Iron Sight 2027",
-  "lieu": "Châteauroux",
-  "debut": "2027-07-28",
-  "fin": "2027-07-29",
-  "statut": "",
+  "pays": "POL",
+  "nom": "Airbase Open Wiechlice 2027 HG",
+  "lieu": "Wiechlice",
+  "debut": "2027-04-29",
+  "fin": "2027-05-02",
+  "statut": "final",
+  "inscription": "2027-01-03",
+  "remplissage": "",
   "coord": [
-   46.8203785,
-   1.6770956
+   51.560503,
+   15.593642
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "3",
+  "pays": "POL",
+  "nom": "Airbase Open Wiechlice 2027 PCC",
+  "lieu": "Wiechlice",
+  "debut": "2027-04-29",
+  "fin": "2027-05-02",
+  "statut": "final",
+  "inscription": "2027-01-03",
+  "remplissage": "",
+  "coord": [
+   51.560503,
+   15.593642
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Wicked Witches Walpurgis Night Match",
+  "lieu": "Lichtenfels",
+  "debut": "2027-04-29",
+  "fin": "2027-05-02",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "68%",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "12. Münsterland-Match",
+  "lieu": "Borgholzhausen",
+  "debut": "2027-05-01",
+  "fin": "2027-05-02",
+  "statut": "final",
+  "inscription": "2027-01-03",
+  "remplissage": "",
+  "coord": [
+   52.089767063911836,
+   8.270655811792997
   ]
  },
  {
   "discipline": "HG",
   "niveau": "3",
-  "nom": "CDF Optic Sight 2027",
-  "lieu": "Châteauroux",
-  "debut": "2027-07-30",
-  "fin": "2027-07-31",
-  "statut": "",
+  "pays": "GER",
+  "nom": "3oak Open Handgun 2027",
+  "lieu": "Dreieich",
+  "debut": "2027-05-06",
+  "fin": "2027-05-08",
+  "statut": "final",
+  "inscription": "2027-01-31",
+  "remplissage": "",
   "coord": [
-   46.8203785,
-   1.6770956
+   50.005053314767466,
+   8.682680469388625
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "TSCA Deep Water Cup HG & PCC 2027",
+  "lieu": "Saint Jean de Marsacq",
+  "debut": "2027-05-07",
+  "fin": "2027-05-09",
+  "statut": "final",
+  "inscription": "2027-01-03",
+  "remplissage": "",
+  "coord": [
+   43.642528867578754,
+   -1.2745250020369412
   ]
  },
  {
   "discipline": "HG",
-  "niveau": "3",
-  "nom": "TVR Cup 2027",
-  "lieu": "Lain",
-  "debut": "2027-09-17",
-  "fin": "2027-09-19",
-  "statut": "définitif",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Level II Series - Extreme Positions V 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-05-14",
+  "fin": "2027-05-15",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
   "coord": [
-   47.61768,
-   3.34346
+   51.23545104831158,
+   6.8293497653621476
   ]
  },
  {
   "discipline": "HG, PCC",
   "niveau": "2",
+  "pays": "FRA",
+  "nom": "Racan HG & PCC Trophy 2027",
+  "lieu": "Saint Paterne Racan",
+  "debut": "2027-05-15",
+  "fin": "2027-05-17",
+  "statut": "final",
+  "inscription": "2027-01-10",
+  "remplissage": "",
+  "coord": [
+   47.59116,
+   0.51787
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Landesmeisterschaft M-V PCC 2027",
+  "lieu": "Güstrow",
+  "debut": "2027-05-20",
+  "fin": "2027-05-22",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.80979746797277,
+   12.239700198365059
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "King of Sloth Series V/VI",
+  "lieu": "Lichtenfels",
+  "debut": "2027-05-23",
+  "fin": "2027-05-23",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Bodensee Gladiator",
+  "lieu": "Friedrichshafen",
+  "debut": "2027-05-26",
+  "fin": "2027-05-30",
+  "statut": "pending",
+  "inscription": "2027-03-14",
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Bodensee Gladiator PCC",
+  "lieu": "Friedrichshafen",
+  "debut": "2027-05-26",
+  "fin": "2027-05-30",
+  "statut": "pending",
+  "inscription": "2027-03-14",
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "2. Vereinsmatch SG Münster e.V. 2027",
+  "lieu": "Borgholzhausen",
+  "debut": "2027-05-27",
+  "fin": "2027-05-27",
+  "statut": "final",
+  "inscription": "2027-04-11",
+  "remplissage": "",
+  "coord": [
+   52.089767063911836,
+   8.270655811792997
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Helmbrechts-Cup 2027",
+  "lieu": "Helmbrechts",
+  "debut": "2027-05-27",
+  "fin": "2027-05-30",
+  "statut": "final",
+  "inscription": "2027-01-01",
+  "remplissage": "",
+  "coord": [
+   50.241877134126376,
+   11.722658484806193
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Zusamzeller PCC Masters 2027 - Part 1",
+  "lieu": "Zusamzell",
+  "debut": "2027-05-28",
+  "fin": "2027-05-30",
+  "statut": "pending",
+  "inscription": "2027-01-01",
+  "remplissage": "",
+  "coord": [
+   48.4808417962035,
+   10.60716641007788
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Berlin LLZ Summer Breeze Cup 3 Level III Match 202...",
+  "lieu": "Berlin",
+  "debut": "2027-06-03",
+  "fin": "2027-06-06",
+  "statut": "final",
+  "inscription": "2027-03-28",
+  "remplissage": "",
+  "coord": [
+   52.567666793202115,
+   13.213915386355715
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Estenfeld Beginners VI",
+  "lieu": "Estenfeld",
+  "debut": "2027-06-04",
+  "fin": "2027-06-06",
+  "statut": "final",
+  "inscription": "2027-02-01",
+  "remplissage": "",
+  "coord": [
+   49.82044983534925,
+   10.009960242397101
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "3. IPSC Kelstermatch",
+  "lieu": "Kelsterbach",
+  "debut": "2027-06-05",
+  "fin": "2027-06-06",
+  "statut": "final",
+  "inscription": "2027-02-02",
+  "remplissage": "",
+  "coord": [
+   50.07075715097317,
+   8.530744727017131
+  ]
+ },
+ {
+  "discipline": "Gr. Tourn.",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "IPSC goes Cinema another trial, save the date",
+  "lieu": "Rehden",
+  "debut": "2027-06-05",
+  "fin": "2027-06-06",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   52.609585252271216,
+   8.494714483039909
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Estenfeld PCC Take II",
+  "lieu": "Estenfeld",
+  "debut": "2027-06-08",
+  "fin": "2027-06-10",
+  "statut": "final",
+  "inscription": "2027-02-01",
+  "remplissage": "",
+  "coord": [
+   49.82044983534925,
+   10.009960242397101
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "Match des Gônes 2027",
+  "lieu": "Saint Priest",
+  "debut": "2027-06-11",
+  "fin": "2027-06-13",
+  "statut": "final",
+  "inscription": "2027-03-01",
+  "remplissage": "",
+  "coord": [
+   45.719447,
+   4.943265
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Offene LM LV12 IPSC Handgun 2027",
+  "lieu": "Brand-Erbisdorf",
+  "debut": "2027-06-11",
+  "fin": "2027-06-13",
+  "statut": "final",
+  "inscription": "2027-03-14",
+  "remplissage": "",
+  "coord": [
+   50.8466862421844,
+   13.29948463314873
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "PSC Fastsummer 7.0",
+  "lieu": "Karlstadt",
+  "debut": "2027-06-11",
+  "fin": "2027-06-13",
+  "statut": "final",
+  "inscription": "2027-01-31",
+  "remplissage": "",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Landesmeisterschaft M-V Handgun 2027",
+  "lieu": "Güstrow",
+  "debut": "2027-06-17",
+  "fin": "2027-06-19",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.80979746797277,
+   12.239700198365059
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Level II Series - Hard to Shoot V 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-06-18",
+  "fin": "2027-06-19",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Offene Landesmeisterschaft LV11",
+  "lieu": "Leipzig",
+  "debut": "2027-06-18",
+  "fin": "2027-06-20",
+  "statut": "final",
+  "inscription": "2027-02-07",
+  "remplissage": "",
+  "coord": [
+   51.35011885814515,
+   12.334602284153723
+  ]
+ },
+ {
+  "discipline": "SG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "RLP Shotgun Cup 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-06-18",
+  "fin": "2027-06-20",
+  "statut": "final",
+  "inscription": "2027-01-01",
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Bodensee Waterworld",
+  "lieu": "Friedrichshafen",
+  "debut": "2027-06-25",
+  "fin": "2027-06-27",
+  "statut": "pending",
+  "inscription": "2027-03-21",
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Bodensee Waterworld PCC",
+  "lieu": "Friedrichshafen",
+  "debut": "2027-06-25",
+  "fin": "2027-06-27",
+  "statut": "pending",
+  "inscription": "2027-03-21",
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "Uzes Cup 2027",
+  "lieu": "Saint-Siffret",
+  "debut": "2027-06-25",
+  "fin": "2027-06-27",
+  "statut": "final",
+  "inscription": null,
+  "remplissage": "93%",
+  "coord": [
+   44.00759422102515,
+   4.484749763678725
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Guns and Roses Handgun 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-07-02",
+  "fin": "2027-07-04",
+  "statut": "pending",
+  "inscription": "2026-12-27",
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Guns and Roses PCC 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-07-02",
+  "fin": "2027-07-04",
+  "statut": "pending",
+  "inscription": "2026-12-27",
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "POR",
+  "nom": "Bracara Augusta Match 2027",
+  "lieu": "Cabanelas",
+  "debut": "2027-07-03",
+  "fin": "2027-07-03",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   41.59606023055182,
+   -8.505720106257781
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "3",
+  "pays": "POL",
+  "nom": "Airbase Open: The Grand Slam 2027 HG and PCC",
+  "lieu": "Wiechlice",
+  "debut": "2027-07-06",
+  "fin": "2027-07-11",
+  "statut": "final",
+  "inscription": "2027-01-17",
+  "remplissage": "",
+  "coord": [
+   51.560503,
+   15.593642
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "SUI",
+  "nom": "Jungfrau Extreme Challenge",
+  "lieu": "Matten bei Interlaken",
+  "debut": "2027-07-08",
+  "fin": "2027-07-11",
+  "statut": "final",
+  "inscription": "2027-01-05",
+  "remplissage": "",
+  "coord": [
+   46.67633211263903,
+   7.86550045592105
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "12. Heidberg-Cup",
+  "lieu": "Külsheim",
+  "debut": "2027-07-09",
+  "fin": "2027-07-10",
+  "statut": "final",
+  "inscription": "2027-01-06",
+  "remplissage": "",
+  "coord": [
+   49.66440900691765,
+   9.542042722137664
+  ]
+ },
+ {
+  "discipline": "HG-KK",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "12. Heidberg-Cup KK",
+  "lieu": "Külsheim",
+  "debut": "2027-07-11",
+  "fin": "2027-07-11",
+  "statut": "final",
+  "inscription": "2027-01-06",
+  "remplissage": "",
+  "coord": [
+   49.66440900691765,
+   9.542042722137664
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Level II Series - Moving Targets VIII 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-07-16",
+  "fin": "2027-07-17",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "100 Years KKS-Karlstadt-Charity-Cup",
+  "lieu": "Karlstadt",
+  "debut": "2027-07-24",
+  "fin": "2027-07-25",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "5. Bembelbowl 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-07-30",
+  "fin": "2027-08-01",
+  "statut": "final",
+  "inscription": "2027-03-02",
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "LV5_LM IPSC PCC",
+  "lieu": "Philippsburg",
+  "debut": "2027-07-31",
+  "fin": "2027-07-31",
+  "statut": "final",
+  "inscription": "2027-02-01",
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Ostsee Fun Handgun 2027",
+  "lieu": "Güstrow",
+  "debut": "2027-08-20",
+  "fin": "2027-08-21",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.80979746797277,
+   12.239700198365059
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Ostsee Fun PCC 2027",
+  "lieu": "Güstrow",
+  "debut": "2027-08-20",
+  "fin": "2027-08-21",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.80979746797277,
+   12.239700198365059
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "20. IPSC Hessen-Cup 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-08-20",
+  "fin": "2027-08-22",
+  "statut": "final",
+  "inscription": "2027-05-01",
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "2027 Parchim Indoor Masters 3",
+  "lieu": "Parchim",
+  "debut": "2027-08-21",
+  "fin": "2027-08-22",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - Miami Vice",
+  "lieu": "Philippsburg",
+  "debut": "2027-08-21",
+  "fin": "2027-08-22",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "3rd Sportshooter Cup 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-08-27",
+  "fin": "2027-08-29",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "IPSC goes Cinema 14th Edition",
+  "lieu": "Rehden",
+  "debut": "2027-09-04",
+  "fin": "2027-09-05",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   52.609585252271216,
+   8.494714483039909
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Level II Series - PCC Beginners III 2026",
+  "lieu": "Düsseldorf",
+  "debut": "2027-09-10",
+  "fin": "2027-09-11",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "13. Münsterland-Match",
+  "lieu": "Borgholzhausen",
+  "debut": "2027-09-11",
+  "fin": "2027-09-12",
+  "statut": "final",
+  "inscription": "2027-05-16",
+  "remplissage": "",
+  "coord": [
+   52.089767063911836,
+   8.270655811792997
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "4. IPSC Kelstermatch",
+  "lieu": "Kelsterbach",
+  "debut": "2027-09-11",
+  "fin": "2027-09-12",
+  "statut": "final",
+  "inscription": "2027-05-11",
+  "remplissage": "",
+  "coord": [
+   50.07075715097317,
+   8.530744727017131
+  ]
+ },
+ {
+  "discipline": "SG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Bodensee Pirates",
+  "lieu": "Friedrichshafen",
+  "debut": "2027-09-17",
+  "fin": "2027-09-19",
+  "statut": "pending",
+  "inscription": "2027-07-18",
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "PSC All Stars 2027",
+  "lieu": "Karlstadt",
+  "debut": "2027-09-17",
+  "fin": "2027-09-19",
+  "statut": "final",
+  "inscription": "2027-04-30",
+  "remplissage": "",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "FRA",
+  "nom": "TVR Cup 2027",
+  "lieu": "Lain",
+  "debut": "2027-09-17",
+  "fin": "2027-09-19",
+  "statut": "final",
+  "inscription": "2027-03-07",
+  "remplissage": "",
+  "coord": [
+   47.59073285156027,
+   3.3466995225725937
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "The Hunger Games 2027",
+  "lieu": "Leipzig",
+  "debut": "2027-09-17",
+  "fin": "2027-09-19",
+  "statut": "final",
+  "inscription": "2027-05-30",
+  "remplissage": "",
+  "coord": [
+   51.35011885814515,
+   12.334602284153723
+  ]
+ },
+ {
+  "discipline": "HG, PCC",
+  "niveau": "2",
+  "pays": "FRA",
   "nom": "CVL Cup 2027",
   "lieu": "Saint-Georges-sur-Cher",
   "debut": "2027-09-24",
   "fin": "2027-09-25",
-  "statut": "définitif",
+  "statut": "final",
+  "inscription": "2027-03-01",
+  "remplissage": "",
   "coord": [
-   47.3258694,
-   1.1304784
+   47.329747,
+   1.15707
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Crowned Bull Head IPSC Handgun Match 2027",
+  "lieu": "Parchim",
+  "debut": "2027-09-24",
+  "fin": "2027-09-26",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Fenix NRW Trophy 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-09-24",
+  "fin": "2027-09-26",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "16th Geco IPSC Masters",
+  "lieu": "Philippsburg",
+  "debut": "2027-10-01",
+  "fin": "2027-10-03",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "RF",
+  "niveau": "3",
+  "pays": "POL",
+  "nom": "Delta 360  Rifle",
+  "lieu": "Wiechlice",
+  "debut": "2027-10-01",
+  "fin": "2027-10-03",
+  "statut": "final",
+  "inscription": "2027-01-01",
+  "remplissage": "",
+  "coord": [
+   51.560503,
+   15.593642
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "GHS Banana Cup VIII - 100 Jahre GHS",
+  "lieu": "Renchen",
+  "debut": "2027-10-01",
+  "fin": "2027-10-03",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   48.57942430768395,
+   8.00210600468027
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Indian Summer Grinning Bear",
+  "lieu": "Lichtenfels",
+  "debut": "2027-10-07",
+  "fin": "2027-10-10",
+  "statut": "pending",
+  "inscription": null,
+  "remplissage": "28%",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Level II Series - Beginners XI 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-10-15",
+  "fin": "2027-10-16",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Helmbrechts-Cup PCC Herbst 2027, LM ASS Thüringen",
+  "lieu": "Helmbrechts",
+  "debut": "2027-10-16",
+  "fin": "2027-10-16",
+  "statut": "final",
+  "inscription": "2027-05-01",
+  "remplissage": "",
+  "coord": [
+   50.241877134126376,
+   11.722658484806193
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Helmbrechts-Cup Half-Life Herbst 2027",
+  "lieu": "Helmbrechts",
+  "debut": "2027-10-17",
+  "fin": "2027-10-17",
+  "statut": "final",
+  "inscription": "2027-05-01",
+  "remplissage": "",
+  "coord": [
+   50.241877134126376,
+   11.722658484806193
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "2027 Parchim Indoor Masters 4",
+  "lieu": "Parchim",
+  "debut": "2027-10-23",
+  "fin": "2027-10-24",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - Big Transilvania",
+  "lieu": "Philippsburg",
+  "debut": "2027-10-23",
+  "fin": "2027-10-24",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "Berlin LLZ Halloween Cup 4 Level III Match 2027",
+  "lieu": "Berlin",
+  "debut": "2027-10-28",
+  "fin": "2027-10-31",
+  "statut": "final",
+  "inscription": "2027-08-22",
+  "remplissage": "",
+  "coord": [
+   52.567666793202115,
+   13.213915386355715
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "12. Karlstadt Cup powered by Frankonia",
+  "lieu": "Karlstadt",
+  "debut": "2027-10-29",
+  "fin": "2027-10-31",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "5. Karlstadt PCC Cup",
+  "lieu": "Karlstadt",
+  "debut": "2027-11-01",
+  "fin": "2027-11-01",
+  "statut": "planned",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "3. Vereinsmatch SG Münster e.V. 2027",
+  "lieu": "Borgholzhausen",
+  "debut": "2027-11-04",
+  "fin": "2027-11-04",
+  "statut": "final",
+  "inscription": "2027-09-19",
+  "remplissage": "",
+  "coord": [
+   52.089767063911836,
+   8.270655811792997
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - GhostTown",
+  "lieu": "Philippsburg",
+  "debut": "2027-11-06",
+  "fin": "2027-11-07",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "2nd Family and Friends 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-11-12",
+  "fin": "2027-11-14",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "BEL",
+  "nom": "Fort Lier Crazy Business 19th Edition",
+  "lieu": "Lier",
+  "debut": "2027-11-12",
+  "fin": "2027-11-14",
+  "statut": "final",
+  "inscription": "2027-09-18",
+  "remplissage": "",
+  "coord": [
+   51.118284106646605,
+   4.599252722572383
+  ]
+ },
+ {
+  "discipline": "MR",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Offene LM LV12 IPSC Mini Rifle 2027",
+  "lieu": "Brand-Erbisdorf",
+  "debut": "2027-11-12",
+  "fin": "2027-11-14",
+  "statut": "final",
+  "inscription": "2027-08-29",
+  "remplissage": "",
+  "coord": [
+   50.8466862421844,
+   13.29948463314873
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "PSG Handgun Herbst Challenge 2027",
+  "lieu": "Güstrow",
+  "debut": "2027-11-13",
+  "fin": "2027-11-13",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.80979746797277,
+   12.239700198365059
+  ]
+ },
+ {
+  "discipline": "SG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "PSG Shotgun Herbst Challenge 2027",
+  "lieu": "Güstrow",
+  "debut": "2027-11-13",
+  "fin": "2027-11-13",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.80979746797277,
+   12.239700198365059
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "2027 Parchim Indoor Masters 5",
+  "lieu": "Parchim",
+  "debut": "2027-11-13",
+  "fin": "2027-11-14",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   53.442773172202024,
+   11.856084105709318
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "13th PSC Challenge 2027",
+  "lieu": "Karlstadt",
+  "debut": "2027-11-26",
+  "fin": "2027-11-28",
+  "statut": "final",
+  "inscription": "2027-06-30",
+  "remplissage": "",
+  "coord": [
+   49.95549043478704,
+   9.783251740550964
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Bodensee Vikings",
+  "lieu": "Friedrichshafen",
+  "debut": "2027-11-26",
+  "fin": "2027-11-28",
+  "statut": "pending",
+  "inscription": "2027-09-26",
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "PCC",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "Bodensee Vikings PCC",
+  "lieu": "Friedrichshafen",
+  "debut": "2027-11-26",
+  "fin": "2027-11-28",
+  "statut": "pending",
+  "inscription": "2027-09-26",
+  "remplissage": "",
+  "coord": [
+   47.673318557982796,
+   9.449572940470347
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FSC Weihnachtsmatch 2027",
+  "lieu": "Brand-Erbisdorf",
+  "debut": "2027-12-03",
+  "fin": "2027-12-05",
+  "statut": "final",
+  "inscription": "2027-10-03",
+  "remplissage": "",
+  "coord": [
+   50.8466862421844,
+   13.29948463314873
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "5. IPSC Kelstermatch",
+  "lieu": "Kelsterbach",
+  "debut": "2027-12-04",
+  "fin": "2027-12-05",
+  "statut": "final",
+  "inscription": "2027-08-03",
+  "remplissage": "",
+  "coord": [
+   50.07075715097317,
+   8.530744727017131
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "SDS e. V. - Adlers Landung",
+  "lieu": "Philippsburg",
+  "debut": "2027-12-04",
+  "fin": "2027-12-05",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Berlin LLZ Weihnachts Cup 5 Level II Match 2027 (o...",
+  "lieu": "Berlin",
+  "debut": "2027-12-09",
+  "fin": "2027-12-12",
+  "statut": "final",
+  "inscription": "2027-10-17",
+  "remplissage": "",
+  "coord": [
+   52.567666793202115,
+   13.213915386355715
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "Crazy Rudolph Weihnachtsmatch II",
+  "lieu": "Lichtenfels",
+  "debut": "2027-12-09",
+  "fin": "2027-12-12",
+  "statut": "planned",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   50.14977699435107,
+   11.059671281306032
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "2nd M-Arms Elite Cup 2027",
+  "lieu": "Düsseldorf",
+  "debut": "2027-12-10",
+  "fin": "2027-12-12",
+  "statut": "cancelled",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   51.23545104831158,
+   6.8293497653621476
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FBG X-MAS Fun 2027",
+  "lieu": "Philippsburg",
+  "debut": "2027-12-11",
+  "fin": "2027-12-11",
+  "statut": "final",
+  "inscription": "2027-08-01",
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "IPSC goes Cinema 15th Edition",
+  "lieu": "Rehden",
+  "debut": "2027-12-18",
+  "fin": "2027-12-19",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   52.609585252271216,
+   8.494714483039909
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "FBG „Michael-Baten-Cup“ 2028",
+  "lieu": "Philippsburg",
+  "debut": "2028-01-15",
+  "fin": "2028-01-16",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
+  ]
+ },
+ {
+  "discipline": "HG",
+  "niveau": "3",
+  "pays": "GER",
+  "nom": "RLP Open 2028 powered by Arma Zeka",
+  "lieu": "Philippsburg",
+  "debut": "2028-03-31",
+  "fin": "2028-04-02",
+  "statut": "announced",
+  "inscription": null,
+  "remplissage": "",
+  "coord": [
+   49.221336104940754,
+   8.477667128969403
   ]
  }
 ]
