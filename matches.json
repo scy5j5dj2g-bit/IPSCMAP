@@ -713,7 +713,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "28%",
+  "remplissage": "32%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -821,7 +821,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "107%",
+  "remplissage": "108%",
   "coord": [
    53.72257436153481,
    9.935002926893779
@@ -857,7 +857,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "107%",
+  "remplissage": "108%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -947,7 +947,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "160%",
+  "remplissage": "163%",
   "coord": [
    53.442773172202024,
    11.856084105709318
@@ -1373,7 +1373,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "64%",
+  "remplissage": "68%",
   "coord": [
    51.560503,
    15.593642
@@ -1553,7 +1553,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "61%",
+  "remplissage": "62%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1992,7 +1992,7 @@
   ]
  },
  {
-  "lien": "http://www.stcvertus.fr",
+  "lien": "https://ipsc.fftir.org/index.pl?lang=en&match=Phoenix_Shotgun_Trophy_2027",
   "discipline": "SG",
   "niveau": "3",
   "pays": "FRA",
@@ -2000,14 +2000,18 @@
   "lieu": "Vertus",
   "debut": "2027-05-29",
   "fin": "2027-05-30",
-  "statut": "",
+  "statut": "cancelled",
   "inscription": null,
   "heure": "",
   "remplissage": "",
   "coord": [
    48.9145515706531,
    3.98885174318766
-  ]
+  ],
+  "maj": {
+   "statut": "2026-12-24",
+   "lien": "2026-12-24"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=Berlin_LLZ_Summer_Breeze_Cup_3_Level_III_Match_2027",
@@ -2237,7 +2241,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "93%",
+  "remplissage": "94%",
   "coord": [
    44.00759422102515,
    4.484749763678725
