@@ -695,7 +695,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "49%",
+  "remplissage": "50%",
   "coord": [
    28.495495193004768,
    -16.3076376839151
@@ -1071,13 +1071,16 @@
   "debut": "2027-03-05",
   "fin": "2027-03-07",
   "statut": "final",
-  "inscription": "2027-01-04",
-  "heure": "18:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "50%",
   "coord": [
    53.72257436153481,
    9.935002926893779
-  ]
+  ],
+  "maj": {
+   "insc": "2026-12-24"
+  }
  },
  {
   "lien": "",
