@@ -497,7 +497,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "96%",
+  "remplissage": "97%",
   "coord": [
    48.94230567494967,
    8.96075999832672
@@ -605,7 +605,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "111%",
+  "remplissage": "112%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -623,7 +623,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "102%",
+  "remplissage": "105%",
   "coord": [
    49.361802846246455,
    7.269578126772617
@@ -695,7 +695,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "85%",
+  "remplissage": "86%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -767,7 +767,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "115%",
+  "remplissage": "114%",
   "coord": [
    48.7148127519755,
    9.358001259610443
@@ -803,7 +803,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "112%",
+  "remplissage": "113%",
   "coord": [
    53.72257436153481,
    9.935002926893779
@@ -1055,7 +1055,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "60%",
+  "remplissage": "69%",
   "coord": [
    53.72257436153481,
    9.935002926893779
@@ -1099,7 +1099,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "106%",
+  "remplissage": "107%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1171,7 +1171,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "64%",
+  "remplissage": "72%",
   "coord": [
    53.442773172202024,
    11.856084105709318
@@ -1237,7 +1237,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "126%",
+  "remplissage": "127%",
   "coord": [
    49.95549043478704,
    9.783251740550964
@@ -1363,7 +1363,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "69%",
+  "remplissage": "70%",
   "coord": [
    51.560503,
    15.593642
@@ -1381,7 +1381,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "94%",
+  "remplissage": "96%",
   "coord": [
    51.560503,
    15.593642
@@ -1543,7 +1543,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "76%",
+  "remplissage": "82%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -2283,13 +2283,16 @@
   "debut": "2027-07-02",
   "fin": "2027-07-04",
   "statut": "pending",
-  "inscription": "2026-12-27",
-  "heure": "17:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "102%",
   "coord": [
    49.221336104940754,
    8.477667128969403
-  ]
+  ],
+  "maj": {
+   "insc": "2026-12-27"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_GUNSANDROSES_PCC",
@@ -2301,13 +2304,16 @@
   "debut": "2027-07-02",
   "fin": "2027-07-04",
   "statut": "pending",
-  "inscription": "2026-12-27",
-  "heure": "18:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "110%",
   "coord": [
    49.221336104940754,
    8.477667128969403
-  ]
+  ],
+  "maj": {
+   "insc": "2026-12-27"
+  }
  },
  {
   "lien": "",
