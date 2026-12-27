@@ -1,23 +1,5 @@
 [
  {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=15._Dudweiler_Feierabendmatch_2026",
-  "discipline": "HG",
-  "niveau": "1",
-  "pays": "GER",
-  "nom": "15. Dudweiler Feierabendmatch",
-  "lieu": "Dudweiler",
-  "debut": "2026-11-26",
-  "fin": "2026-11-26",
-  "statut": "Results",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "",
-  "coord": [
-   49.28318995787363,
-   7.042510826780196
-  ]
- },
- {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_Bodensee_Vikings_PCC_3",
   "discipline": "PCC",
   "niveau": "1",
@@ -713,7 +695,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "82%",
+  "remplissage": "83%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1363,7 +1345,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "99%",
+  "remplissage": "100%",
   "coord": [
    51.560503,
    15.593642
@@ -1507,7 +1489,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "88%",
+  "remplissage": "89%",
   "coord": [
    51.560503,
    15.593642
