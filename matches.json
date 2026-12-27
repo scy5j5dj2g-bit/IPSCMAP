@@ -695,7 +695,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "51%",
+  "remplissage": "52%",
   "coord": [
    28.495495193004768,
    -16.3076376839151
@@ -713,7 +713,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "80%",
+  "remplissage": "82%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -821,7 +821,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "110%",
+  "remplissage": "112%",
   "coord": [
    53.72257436153481,
    9.935002926893779
@@ -857,7 +857,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "109%",
+  "remplissage": "110%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1001,7 +1001,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "92%",
+  "remplissage": "93%",
   "coord": [
    50.14977699435107,
    11.059671281306032
@@ -1083,7 +1083,7 @@
   }
  },
  {
-  "lien": "",
+  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_FSG_Schongau_-_Quartalsmatch_1-27",
   "discipline": "HG",
   "niveau": "2",
   "pays": "GER",
@@ -1091,14 +1091,19 @@
   "lieu": "Schongau",
   "debut": "2027-03-06",
   "fin": "2027-03-07",
-  "statut": "announced",
-  "inscription": null,
-  "heure": "",
+  "statut": "final",
+  "inscription": "2027-01-18",
+  "heure": "18:00",
   "remplissage": "",
   "coord": [
    47.81831285619486,
    10.925517584368682
-  ]
+  ],
+  "maj": {
+   "statut": "2026-12-27",
+   "insc": "2026-12-27",
+   "lien": "2026-12-27"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_Las_Vegas",
@@ -1112,7 +1117,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "105%",
+  "remplissage": "106%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1502,7 +1507,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "87%",
+  "remplissage": "88%",
   "coord": [
    51.560503,
    15.593642
@@ -1556,7 +1561,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "76%",
+  "remplissage": "75%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1664,7 +1669,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "101%",
+  "remplissage": "102%",
   "coord": [
    49.221336104940754,
    8.477667128969403
