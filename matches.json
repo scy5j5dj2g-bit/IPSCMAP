@@ -1272,12 +1272,15 @@
   "fin": "2027-03-21",
   "statut": "final",
   "inscription": "2026-12-28",
-  "heure": "19:00",
+  "heure": "20:00",
   "remplissage": "",
   "coord": [
    50.29231775911381,
    2.7593979055178517
-  ]
+  ],
+  "maj": {
+   "insc": "2026-12-28"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=HCHL-fruehling_2027",
@@ -2306,7 +2309,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "113%",
+  "remplissage": "115%",
   "coord": [
    49.221336104940754,
    8.477667128969403
