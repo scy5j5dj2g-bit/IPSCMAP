@@ -677,7 +677,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "52%",
+  "remplissage": "54%",
   "coord": [
    28.495495193004768,
    -16.3076376839151
@@ -695,7 +695,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "90%",
+  "remplissage": "91%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1053,15 +1053,15 @@
   "debut": "2027-03-05",
   "fin": "2027-03-07",
   "statut": "final",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "57%",
+  "inscription": "2027-01-04",
+  "heure": "18:00",
+  "remplissage": "",
   "coord": [
    53.72257436153481,
    9.935002926893779
   ],
   "maj": {
-   "insc": "2026-12-24"
+   "insc": "2026-12-28"
   }
  },
  {
@@ -1330,7 +1330,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "73%",
+  "remplissage": "74%",
   "coord": [
    47.5609025113548,
    5.1961433174994
@@ -1546,7 +1546,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "86%",
+  "remplissage": "87%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1796,13 +1796,16 @@
   "debut": "2027-05-06",
   "fin": "2027-05-08",
   "statut": "final",
-  "inscription": "2027-01-31",
+  "inscription": "2027-01-24",
   "heure": "19:30",
   "remplissage": "",
   "coord": [
    50.005053314767466,
    8.682680469388625
-  ]
+  ],
+  "maj": {
+   "insc": "2026-12-28"
+  }
  },
  {
   "lien": "https://ipsc.fftir.org/index.pl?lang=en&match=2027_Deep_Water_Cup_HG_PCC",
@@ -2288,7 +2291,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "110%",
+  "remplissage": "111%",
   "coord": [
    49.221336104940754,
    8.477667128969403
