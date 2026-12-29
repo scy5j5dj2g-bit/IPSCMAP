@@ -72,24 +72,6 @@
   ]
  },
  {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=TheLastWaltz2026",
-  "discipline": "HG",
-  "niveau": "1",
-  "pays": "GER",
-  "nom": "The Last Waltz 2026",
-  "lieu": "Zeulenroda",
-  "debut": "2026-11-28",
-  "fin": "2026-11-28",
-  "statut": "Results",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "",
-  "coord": [
-   50.64320296772731,
-   12.006473410512703
-  ]
- },
- {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_King_of_Sloth_Series_II",
   "discipline": "HG",
   "niveau": "1",
@@ -1171,7 +1153,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "69%",
+  "remplissage": "72%",
   "coord": [
    53.442773172202024,
    11.856084105709318
@@ -1546,7 +1528,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "87%",
+  "remplissage": "88%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -2291,7 +2273,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "111%",
+  "remplissage": "112%",
   "coord": [
    49.221336104940754,
    8.477667128969403
