@@ -1,77 +1,5 @@
 [
  {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_Bodensee_Vikings_PCC_3",
-  "discipline": "PCC",
-  "niveau": "1",
-  "pays": "GER",
-  "nom": "Bodensee Vikings PCC",
-  "lieu": "Friedrichshafen",
-  "debut": "2026-11-27",
-  "fin": "2026-11-29",
-  "statut": "Results",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "",
-  "coord": [
-   47.673318557982796,
-   9.449572940470347
-  ]
- },
- {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_Bodensee_Vikings",
-  "discipline": "HG",
-  "niveau": "2",
-  "pays": "GER",
-  "nom": "Bodensee Vikings",
-  "lieu": "Friedrichshafen",
-  "debut": "2026-11-27",
-  "fin": "2026-11-29",
-  "statut": "Results",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "",
-  "coord": [
-   47.673318557982796,
-   9.449572940470347
-  ]
- },
- {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_11th_PSC_Challenge",
-  "discipline": "HG",
-  "niveau": "3",
-  "pays": "GER",
-  "nom": "11th PSC Challenge 2026",
-  "lieu": "Karlstadt",
-  "debut": "2026-11-27",
-  "fin": "2026-11-29",
-  "statut": "Results",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "",
-  "coord": [
-   49.95549043478704,
-   9.783251740550964
-  ]
- },
- {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_FSG_Schongau_-_Quartalsmatch_4-26",
-  "discipline": "HG",
-  "niveau": "2",
-  "pays": "GER",
-  "nom": "FSG Schongau - Quartalsmatch 4-26",
-  "lieu": "Schongau",
-  "debut": "2026-11-28",
-  "fin": "2026-11-29",
-  "statut": "Results",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "",
-  "coord": [
-   47.81831285619486,
-   10.925517584368682
-  ]
- },
- {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_King_of_Sloth_Series_II",
   "discipline": "HG",
   "niveau": "1",
@@ -785,7 +713,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "116%",
+  "remplissage": "117%",
   "coord": [
    53.72257436153481,
    9.935002926893779
@@ -821,7 +749,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "110%",
+  "remplissage": "111%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1255,7 +1183,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "146%",
+  "remplissage": "147%",
   "coord": [
    50.29231775911381,
    2.7593979055178517
