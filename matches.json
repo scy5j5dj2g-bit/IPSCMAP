@@ -641,7 +641,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "114%",
+  "remplissage": "115%",
   "coord": [
    52.567666793202115,
    13.213915386355715
@@ -713,7 +713,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "117%",
+  "remplissage": "118%",
   "coord": [
    53.72257436153481,
    9.935002926893779
@@ -893,7 +893,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "98%",
+  "remplissage": "99%",
   "coord": [
    50.14977699435107,
    11.059671281306032
@@ -1183,7 +1183,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "147%",
+  "remplissage": "148%",
   "coord": [
    50.29231775911381,
    2.7593979055178517
@@ -1240,11 +1240,32 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "75%",
+  "remplissage": "76%",
   "coord": [
    47.5609025113548,
    5.1961433174994
   ]
+ },
+ {
+  "lien": "",
+  "discipline": "HG",
+  "niveau": "1",
+  "pays": "GER",
+  "nom": "7te HSC Handgun-VM - 2027",
+  "lieu": "Bad Soden",
+  "debut": "2027-03-29",
+  "fin": "2027-03-29",
+  "statut": "announced",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "",
+  "coord": [
+   50.15818330256212,
+   8.502388084441746
+  ],
+  "maj": {
+   "nouveau": "2026-12-30"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=Delta_360_Cup_Rifle_2027",
@@ -1258,7 +1279,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "97%",
+  "remplissage": "98%",
   "coord": [
    51.560503,
    15.593642
@@ -2222,7 +2243,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "120%",
+  "remplissage": "121%",
   "coord": [
    49.221336104940754,
    8.477667128969403
