@@ -407,7 +407,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "97%",
+  "remplissage": "98%",
   "coord": [
    48.94230567494967,
    8.96075999832672
@@ -605,7 +605,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "97%",
+  "remplissage": "98%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -713,7 +713,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "118%",
+  "remplissage": "119%",
   "coord": [
    53.72257436153481,
    9.935002926893779
@@ -1081,7 +1081,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "69%",
+  "remplissage": "75%",
   "coord": [
    53.442773172202024,
    11.856084105709318
@@ -1099,7 +1099,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "93%",
+  "remplissage": "100%",
   "coord": [
    53.442773172202024,
    11.856084105709318
@@ -1279,7 +1279,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "98%",
+  "remplissage": "97%",
   "coord": [
    51.560503,
    15.593642
@@ -1333,7 +1333,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "122%",
+  "remplissage": "123%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1423,7 +1423,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "92%",
+  "remplissage": "93%",
   "coord": [
    51.560503,
    15.593642
@@ -1448,7 +1448,7 @@
   ]
  },
  {
-  "lien": "",
+  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_Shotgun_Cup",
   "discipline": "SG",
   "niveau": "3",
   "pays": "GER",
@@ -1456,14 +1456,19 @@
   "lieu": "Philippsburg",
   "debut": "2027-04-09",
   "fin": "2027-04-11",
-  "statut": "announced",
-  "inscription": null,
-  "heure": "",
+  "statut": "pending",
+  "inscription": "2027-01-08",
+  "heure": "19:00",
   "remplissage": "",
   "coord": [
    49.221336104940754,
    8.477667128969403
-  ]
+  ],
+  "maj": {
+   "statut": "2026-12-30",
+   "insc": "2026-12-30",
+   "lien": "2026-12-30"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_Trigger_Bunny",
@@ -1477,7 +1482,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "90%",
+  "remplissage": "92%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -2222,7 +2227,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "114%",
+  "remplissage": "115%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -2243,7 +2248,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "121%",
+  "remplissage": "123%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -2858,7 +2863,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "31%",
+  "remplissage": "29%",
   "coord": [
    50.14977699435107,
    11.059671281306032
