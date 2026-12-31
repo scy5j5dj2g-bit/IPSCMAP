@@ -407,7 +407,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "98%",
+  "remplissage": "96%",
   "coord": [
    48.94230567494967,
    8.96075999832672
@@ -515,7 +515,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "112%",
+  "remplissage": "113%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -893,7 +893,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "99%",
+  "remplissage": "100%",
   "coord": [
    50.14977699435107,
    11.059671281306032
@@ -1009,7 +1009,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "108%",
+  "remplissage": "110%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1315,7 +1315,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "94%",
+  "remplissage": "95%",
   "coord": [
    51.560503,
    15.593642
@@ -1423,7 +1423,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "93%",
+  "remplissage": "94%",
   "coord": [
    51.560503,
    15.593642
@@ -1458,7 +1458,7 @@
   "fin": "2027-04-11",
   "statut": "pending",
   "inscription": "2027-01-08",
-  "heure": "19:00",
+  "heure": "20:00",
   "remplissage": "",
   "coord": [
    49.221336104940754,
@@ -1466,7 +1466,7 @@
   ],
   "maj": {
    "statut": "2026-12-30",
-   "insc": "2026-12-30",
+   "insc": "2026-12-31",
    "lien": "2026-12-30"
   }
  },
@@ -1590,7 +1590,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "102%",
+  "remplissage": "103%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1939,11 +1939,7 @@
   "coord": [
    48.9145515706531,
    3.98885174318766
-  ],
-  "maj": {
-   "statut": "2026-12-24",
-   "lien": "2026-12-24"
-  }
+  ]
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=Berlin_LLZ_Summer_Breeze_Cup_3_Level_III_Match_2027",
@@ -2090,6 +2086,27 @@
   ]
  },
  {
+  "lien": "https://ipscmatch.de/index.pl?lang=en&match=VORTEX_CUP_2027_IPSC_Rifle",
+  "discipline": "RF",
+  "niveau": "3",
+  "pays": "POL",
+  "nom": "Vortex Cup 2027 IPSC Rifle",
+  "lieu": "Wiechlice",
+  "debut": "2027-06-12",
+  "fin": "2027-06-13",
+  "statut": "final",
+  "inscription": "2027-01-04",
+  "heure": "20:00",
+  "remplissage": "",
+  "coord": [
+   51.560503,
+   15.593642
+  ],
+  "maj": {
+   "nouveau": "2026-12-31"
+  }
+ },
+ {
   "lien": "",
   "discipline": "HG",
   "niveau": "3",
@@ -2173,7 +2190,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "97%",
+  "remplissage": "98%",
   "coord": [
    44.00759422102515,
    4.484749763678725
@@ -2227,7 +2244,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "115%",
+  "remplissage": "116%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -2798,7 +2815,7 @@
   ]
  },
  {
-  "lien": "",
+  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_Geco_IPSC_Masters",
   "discipline": "HG",
   "niveau": "3",
   "pays": "GER",
@@ -2806,14 +2823,19 @@
   "lieu": "Philippsburg",
   "debut": "2027-10-01",
   "fin": "2027-10-03",
-  "statut": "announced",
-  "inscription": null,
-  "heure": "",
+  "statut": "pending",
+  "inscription": "2027-01-29",
+  "heure": "20:00",
   "remplissage": "",
   "coord": [
    49.221336104940754,
    8.477667128969403
-  ]
+  ],
+  "maj": {
+   "statut": "2026-12-31",
+   "insc": "2026-12-31",
+   "lien": "2026-12-31"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=DELTA_360_RIFLE_2027",
