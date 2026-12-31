@@ -1,23 +1,5 @@
 [
  {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2026_King_of_Sloth_Series_II",
-  "discipline": "HG",
-  "niveau": "1",
-  "pays": "GER",
-  "nom": "King of Sloth Series II/VI",
-  "lieu": "Lichtenfels",
-  "debut": "2026-11-30",
-  "fin": "2026-11-30",
-  "statut": "Results",
-  "inscription": null,
-  "heure": "",
-  "remplissage": "",
-  "coord": [
-   50.14977699435107,
-   11.059671281306032
-  ]
- },
- {
   "lien": "http://www.eg-czacademy.com",
   "discipline": "HG, PCC",
   "niveau": "3",
@@ -2265,7 +2247,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "123%",
+  "remplissage": "125%",
   "coord": [
    49.221336104940754,
    8.477667128969403
