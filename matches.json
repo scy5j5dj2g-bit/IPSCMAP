@@ -497,7 +497,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "114%",
+  "remplissage": "112%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -623,7 +623,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "115%",
+  "remplissage": "116%",
   "coord": [
    52.567666793202115,
    13.213915386355715
@@ -821,7 +821,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "166%",
+  "remplissage": "169%",
   "coord": [
    53.442773172202024,
    11.856084105709318
@@ -875,7 +875,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "101%",
+  "remplissage": "102%",
   "coord": [
    50.14977699435107,
    11.059671281306032
@@ -991,7 +991,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "111%",
+  "remplissage": "112%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1229,7 +1229,7 @@
   ]
  },
  {
-  "lien": "",
+  "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_7te-HSC_Match",
   "discipline": "HG",
   "niveau": "1",
   "pays": "GER",
@@ -1237,7 +1237,7 @@
   "lieu": "Bad Soden",
   "debut": "2027-03-29",
   "fin": "2027-03-29",
-  "statut": "announced",
+  "statut": "planned",
   "inscription": null,
   "heure": "",
   "remplissage": "",
@@ -1246,7 +1246,9 @@
    8.502388084441746
   ],
   "maj": {
-   "nouveau": "2026-12-30"
+   "nouveau": "2026-12-30",
+   "statut": "2026-12-31",
+   "lien": "2026-12-31"
   }
  },
  {
@@ -1279,7 +1281,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "64%",
+  "remplissage": "65%",
   "coord": [
    51.560503,
    15.593642
@@ -1297,7 +1299,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "95%",
+  "remplissage": "96%",
   "coord": [
    51.560503,
    15.593642
@@ -1405,7 +1407,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "94%",
+  "remplissage": "95%",
   "coord": [
    51.560503,
    15.593642
@@ -1464,7 +1466,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "92%",
+  "remplissage": "91%",
   "coord": [
    49.221336104940754,
    8.477667128969403
