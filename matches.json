@@ -587,7 +587,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "100%",
+  "remplissage": "102%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1229,6 +1229,27 @@
   ]
  },
  {
+  "lien": "https://ipscmatch.de/index.pl?lang=en&match=8th_IPSC_HG_Level_II_Match_2027",
+  "discipline": "HG",
+  "niveau": "2",
+  "pays": "GER",
+  "nom": "8th IPSC HG Level II Match",
+  "lieu": "Ulm",
+  "debut": "2027-03-27",
+  "fin": "2027-03-29",
+  "statut": "pending",
+  "inscription": "2027-02-01",
+  "heure": "20:00",
+  "remplissage": "",
+  "coord": [
+   48.433613344261076,
+   9.985789782663874
+  ],
+  "maj": {
+   "nouveau": "2027-01-01"
+  }
+ },
+ {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_7te-HSC_Match",
   "discipline": "HG",
   "niveau": "1",
@@ -1466,7 +1487,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "91%",
+  "remplissage": "92%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1899,13 +1920,16 @@
   "debut": "2027-05-28",
   "fin": "2027-05-30",
   "statut": "pending",
-  "inscription": "2027-01-01",
-  "heure": "12:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "16%",
   "coord": [
    48.4808417962035,
    10.60716641007788
-  ]
+  ],
+  "maj": {
+   "insc": "2027-01-01"
+  }
  },
  {
   "lien": "https://ipsc.fftir.org/index.pl?lang=en&match=Phoenix_Shotgun_Trophy_2027",
@@ -2831,13 +2855,16 @@
   "debut": "2027-10-01",
   "fin": "2027-10-03",
   "statut": "final",
-  "inscription": "2027-01-01",
-  "heure": "12:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "21%",
   "coord": [
    51.560503,
    15.593642
-  ]
+  ],
+  "maj": {
+   "insc": "2027-01-01"
+  }
  },
  {
   "lien": "",
