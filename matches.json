@@ -497,7 +497,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "112%",
+  "remplissage": "113%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -569,7 +569,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "55%",
+  "remplissage": "56%",
   "coord": [
    28.495495193004768,
    -16.3076376839151
@@ -587,7 +587,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "102%",
+  "remplissage": "104%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -623,7 +623,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "116%",
+  "remplissage": "115%",
   "coord": [
    52.567666793202115,
    13.213915386355715
@@ -731,7 +731,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "111%",
+  "remplissage": "112%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -785,7 +785,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "105%",
+  "remplissage": "106%",
   "coord": [
    49.19637769496055,
    10.70044578759954
@@ -875,7 +875,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "103%",
+  "remplissage": "102%",
   "coord": [
    50.14977699435107,
    11.059671281306032
@@ -991,7 +991,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "112%",
+  "remplissage": "114%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1063,7 +1063,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "75%",
+  "remplissage": "78%",
   "coord": [
    53.442773172202024,
    11.856084105709318
@@ -1129,7 +1129,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "127%",
+  "remplissage": "129%",
   "coord": [
    49.95549043478704,
    9.783251740550964
@@ -1165,7 +1165,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "147%",
+  "remplissage": "148%",
   "coord": [
    50.29231775911381,
    2.7593979055178517
@@ -1184,13 +1184,16 @@
   "debut": "2027-03-20",
   "fin": "2027-03-21",
   "statut": "final",
-  "inscription": "2027-01-01",
-  "heure": "19:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "100%",
   "coord": [
    50.241877134126376,
    11.722658484806193
-  ]
+  ],
+  "maj": {
+   "insc": "2027-01-01"
+  }
  },
  {
   "lien": "",
@@ -1284,7 +1287,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "97%",
+  "remplissage": "98%",
   "coord": [
    51.560503,
    15.593642
@@ -1487,7 +1490,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "92%",
+  "remplissage": "94%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1703,7 +1706,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "64%",
+  "remplissage": "67%",
   "coord": [
    50.14977699435107,
    11.059671281306032
@@ -1902,13 +1905,16 @@
   "debut": "2027-05-27",
   "fin": "2027-05-30",
   "statut": "final",
-  "inscription": "2027-01-01",
-  "heure": "18:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "122%",
   "coord": [
    50.241877134126376,
    11.722658484806193
-  ]
+  ],
+  "maj": {
+   "insc": "2027-01-01"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=Zusamzeller_PCC_Masters_2027_-_Part_1",
@@ -1922,7 +1928,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "16%",
+  "remplissage": "20%",
   "coord": [
    48.4808417962035,
    10.60716641007788
@@ -2252,7 +2258,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "116%",
+  "remplissage": "117%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -2857,7 +2863,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "21%",
+  "remplissage": "23%",
   "coord": [
    51.560503,
    15.593642
@@ -2896,7 +2902,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "30%",
+  "remplissage": "35%",
   "coord": [
    50.14977699435107,
    11.059671281306032
