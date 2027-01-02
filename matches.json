@@ -569,7 +569,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "56%",
+  "remplissage": "57%",
   "coord": [
    28.495495193004768,
    -16.3076376839151
@@ -577,7 +577,7 @@
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_Winterrange",
-  "discipline": "RF, PCC, ASS, MR",
+  "discipline": "RF",
   "niveau": "2",
   "pays": "GER",
   "nom": "Winterrange 2027",
@@ -591,7 +591,10 @@
   "coord": [
    49.221336104940754,
    8.477667128969403
-  ]
+  ],
+  "maj": {
+   "nouveau": "2027-01-02"
+  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_King_of_Sloth_Series_III",
@@ -1186,7 +1189,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "100%",
+  "remplissage": "104%",
   "coord": [
    50.241877134126376,
    11.722658484806193
@@ -1230,27 +1233,6 @@
    47.5609025113548,
    5.1961433174994
   ]
- },
- {
-  "lien": "https://ipscmatch.de/index.pl?lang=en&match=8th_IPSC_HG_Level_II_Match_2027",
-  "discipline": "HG",
-  "niveau": "2",
-  "pays": "GER",
-  "nom": "8th IPSC HG Level II Match",
-  "lieu": "Ulm",
-  "debut": "2027-03-27",
-  "fin": "2027-03-29",
-  "statut": "pending",
-  "inscription": "2027-02-01",
-  "heure": "20:00",
-  "remplissage": "",
-  "coord": [
-   48.433613344261076,
-   9.985789782663874
-  ],
-  "maj": {
-   "nouveau": "2027-01-01"
-  }
  },
  {
   "lien": "https://ipscmatch.de/index.pl?lang=en&match=2027_7te-HSC_Match",
@@ -1449,7 +1431,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "69%",
+  "remplissage": "71%",
   "coord": [
    51.560503,
    15.593642
@@ -1490,7 +1472,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "94%",
+  "remplissage": "95%",
   "coord": [
    49.221336104940754,
    8.477667128969403
@@ -1706,7 +1688,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "67%",
+  "remplissage": "69%",
   "coord": [
    50.14977699435107,
    11.059671281306032
@@ -1907,7 +1889,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "122%",
+  "remplissage": "125%",
   "coord": [
    50.241877134126376,
    11.722658484806193
@@ -1928,7 +1910,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "20%",
+  "remplissage": "25%",
   "coord": [
    48.4808417962035,
    10.60716641007788
@@ -2184,13 +2166,16 @@
   "debut": "2027-06-18",
   "fin": "2027-06-20",
   "statut": "final",
-  "inscription": "2027-01-01",
-  "heure": "20:00",
-  "remplissage": "",
+  "inscription": null,
+  "heure": "",
+  "remplissage": "43%",
   "coord": [
    49.221336104940754,
    8.477667128969403
-  ]
+  ],
+  "maj": {
+   "insc": "2027-01-02"
+  }
  },
  {
   "lien": "https://ipsc.fftir.org/index.pl?lang=en&match=2027_UZES_CUP",
@@ -2863,7 +2848,7 @@
   "statut": "final",
   "inscription": null,
   "heure": "",
-  "remplissage": "23%",
+  "remplissage": "25%",
   "coord": [
    51.560503,
    15.593642
@@ -2902,7 +2887,7 @@
   "statut": "pending",
   "inscription": null,
   "heure": "",
-  "remplissage": "35%",
+  "remplissage": "39%",
   "coord": [
    50.14977699435107,
    11.059671281306032
